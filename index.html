@@ -431,8 +431,7 @@ const nav = $('#nav'), menuBtn = $('#menuBtn');
 function closeMenu() { nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); }
 menuBtn.onclick = () => { const o = nav.classList.toggle('open'); menuBtn.setAttribute('aria-expanded', o); };
 $$('.nav-panel a').forEach(a => a.addEventListener('click', closeMenu));
-let lastY = 0;
-addEventListener('scroll', () => { const y = scrollY; if (!nav.classList.contains('open')) nav.classList.toggle('hide', y > lastY && y > 200); lastY = y; }, { passive: true });
+
 const PAGES = ['256101_22f48bd8740c49d09ed80416bc782c9b','256101_4b117b0b457f43f5aa707885073b49cd','256101_f7affc3930fd4158b4b10bd5f3ac34d8','256101_ca6ec24258ed427793665e6d86247003','256101_d0dd9730a2364d0ab97651bd0856a04c','256101_f985e946caaa4184839868c25d71aec4','256101_af43d1fd2c3a4f1dbb21b5a7bcf99d5f','256101_297b0d30ae444c8d8b0d92103d2d05bc'];
 const pageURL = id => IMG[id];
 const kelp = (c1, c2) => `<svg viewBox="0 0 120 220"><path d="M60 220 C50 160 80 120 55 60 C45 35 60 15 70 0" stroke="${c1}" stroke-width="6" fill="none"/>${[30,60,90,120,150,180].map((y,i)=>`<path d="M${58 + (i%2?6:-4)} ${y} q${i%2?40:-40} -10 ${i%2?55:-55} -40 q${i%2?-30:30} 20 ${i%2?-55:55} 40z" fill="${i%2?c1:c2}"/>`).join('')}</svg>`;
