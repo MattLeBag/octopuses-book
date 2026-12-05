@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buy the book · Octopuses – Underwater Wonders by Sheree Marris</title>
+<meta name="description" content="Buy Octopuses – Underwater Wonders, the world's first book dedicated to octopuses, by marine biologist Sheree Marris. $29.95 AUD.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://static.wixstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400..900;1,400..500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1b3a8c;--night:#0a1838;--green:#b31e8d;--sun:#f0b04a;--lime:#5dcbec;--coral:#ef8fae;--sky:#3fb7e1;--page:#f7f2ed;--ember:#e8742c;--muted:#4a5f80;--line:#1b3a8c29;--line-light:#ffffff22;--font:"Inter Tight","Helvetica Neue",Arial,system-ui,sans-serif;--fs-mega:clamp(3.4rem,9.2vw,9.5rem);--fs-display:clamp(2.6rem,6vw,5.6rem);--fs-h1:clamp(2rem,3.8vw,3.4rem);--fs-h2:clamp(1.45rem,2.3vw,2.1rem);--r-card:14px;--ease:cubic-bezier(.16,1,.3,1);--breathe:cubic-bezier(.37,0,.63,1);--pad:clamp(20px,4vw,96px);--maxw:1600px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font);font-size:1.0625rem;line-height:1.55;color:var(--navy);background:var(--page);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}img,svg{display:block}
+::selection{background:var(--lime);color:var(--navy)}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-size:.875rem;font-weight:500;color:var(--muted)}
+.dark .eyebrow{color:#cdd8f0}
+.hl-lime{color:var(--lime)}.hl-green{color:var(--green)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;height:48px;padding:0 20px;border-radius:6px;font-size:13.5px;font-weight:700;text-transform:uppercase;letter-spacing:.01em;transition:background .25s,color .25s,transform .4s var(--ease);white-space:nowrap}
+.btn .arr{display:inline-block;transition:transform .4s var(--ease)}.btn:hover .arr{transform:translate(3px,3px)}
+.btn-lime{background:var(--lime);color:var(--navy)}.btn-lime:hover{background:#fff}
+.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--green)}
+.btn-ghost{border:1px solid #ffffff55;color:#fff}.btn-ghost:hover{background:#fff;color:var(--navy)}
+.line{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+.line>span{display:inline-block;transform:translateY(105%);transition:transform 1.1s var(--ease)}
+.in .line>span,.line.in>span{transform:none}
+.line:nth-child(2)>span{transition-delay:.08s}.line:nth-child(3)>span{transition-delay:.16s}
+.fade{opacity:0;transform:translateY(24px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.fade.in,.in .fade{opacity:1;transform:none}
+.d1{transition-delay:.1s!important}.d2{transition-delay:.2s!important}.d3{transition-delay:.3s!important}.d4{transition-delay:.4s!important}
+
+/* nav (same as home) */
+.nav{position:fixed;top:14px;left:50%;z-index:100;width:min(620px,calc(100% - 28px));transform:translateX(-50%)}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;height:52px;padding:0 6px 0 16px;border-radius:10px;background:#1b3a8ccc;backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border:1px solid #ffffff1a;color:#fff}
+.back{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;height:40px}
+.back span{display:inline-block;transition:transform .4s var(--ease)}.back:hover span{transform:translateX(-3px)}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:17px;letter-spacing:-.03em}
+.logo svg{width:22px;height:22px}
+.nav .btn{height:40px;padding:0 14px;font-size:12px}
+
+/* hero / purchase */
+.shop{position:relative;min-height:100vh;padding:120px 0 80px;background:radial-gradient(120% 90% at 30% 40%,#0d5a7a 0%,#1b3a8c 42%,#0a1838 100%);color:#fff;overflow:hidden}
+.crumbs{font-size:12px;color:#cdd8f0;margin-bottom:28px}
+.crumbs a:hover{color:var(--lime)}
+.shop-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:clamp(30px,5vw,90px);align-items:start}
+.gallery{min-width:0}
+.stage{position:relative;aspect-ratio:941/700;perspective:1400px}
+.stage .glow{position:absolute;left:10%;right:10%;bottom:4%;height:16%;background:radial-gradient(50% 50% at 50% 50%,#00000080,transparent);filter:blur(10px)}
+.slide{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transform:scale(.96);transition:opacity .7s var(--ease),transform .9s var(--ease);pointer-events:none}
+.slide.on{opacity:1;transform:none;pointer-events:auto}
+.slide img{max-width:100%;max-height:100%;cursor:zoom-in}
+.slide.spread img{border-radius:6px;box-shadow:0 30px 70px #0009;background:#fff}
+.slide.cover .tilt{width:100%;transform-style:preserve-3d;transition:transform .6s var(--ease);animation:bob 7s var(--breathe) infinite alternate}
+@keyframes bob{from{translate:0 -8px}to{translate:0 10px}}
+.thumbs{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;margin-top:22px}
+.thumbs button{width:100%;aspect-ratio:10/7;border-radius:6px;overflow:hidden;border:1px solid #ffffff33;opacity:.55;transition:opacity .3s,border-color .3s,transform .4s var(--ease);background:#ffffff14}
+.thumbs button:hover{opacity:.9;transform:translateY(-2px)}
+.thumbs button.on{opacity:1;border-color:var(--lime);box-shadow:0 0 0 2px var(--lime)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs button:first-child img{object-fit:contain;padding:3px}
+.counter{display:flex;justify-content:space-between;margin-top:14px;font-size:12px;color:#cdd8f0}
+.counter .arrows{display:flex;gap:8px}
+.counter .arrows button{width:34px;height:34px;border:1px solid #ffffff33;border-radius:6px;font-size:16px;transition:background .25s,color .25s}
+.counter .arrows button:hover{background:#fff;color:var(--navy)}
+
+.panel{position:sticky;top:96px;border:1px solid var(--line-light);border-radius:var(--r-card);background:#0a183866;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);padding:clamp(24px,3vw,40px)}
+.panel h1{font-size:clamp(2.2rem,4.4vw,4rem);font-weight:800;text-transform:uppercase;letter-spacing:-.045em;line-height:.9;margin:12px 0 14px}
+.by{font-size:15px;color:#dfe8f4}
+.by b{color:#fff}
+.price-row{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin:28px 0 22px;padding:20px 0;border-top:1px solid var(--line-light);border-bottom:1px solid var(--line-light)}
+.price{font-size:clamp(3rem,5.4vw,4.6rem);font-weight:900;letter-spacing:-.05em;line-height:.85;font-variant-numeric:tabular-nums}
+.price small{font-size:.28em;letter-spacing:.02em;font-weight:700;color:var(--lime);margin-left:8px;vertical-align:top}
+.tags{display:flex;flex-direction:column;align-items:flex-end;gap:6px;font-size:12px;color:#cdd8f0}
+.tags span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--lime);margin-right:8px;vertical-align:middle}
+.buy{width:100%;height:58px;font-size:15px}
+.note{margin-top:14px;font-size:12.5px;color:#cdd8f0;line-height:1.45}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line-light);border:1px solid var(--line-light);border-radius:8px;overflow:hidden;margin-top:24px}
+.mini div{background:#0a183899;padding:14px 12px}
+.mini b{display:block;font-size:1.5rem;font-weight:900;letter-spacing:-.04em;line-height:1}
+.mini span{font-size:11.5px;color:#cdd8f0}
+
+/* inside */
+.inside{padding:clamp(80px,10vw,150px) 0}
+.inside-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,6vw,110px);align-items:start}
+.inside h2{font-size:var(--fs-display);font-weight:800;text-transform:uppercase;letter-spacing:-.045em;line-height:.9;margin-top:12px}
+.inside p{font-size:clamp(1.05rem,1.3vw,1.2rem);line-height:1.5}
+.inside p+p{margin-top:18px}
+.inside .lead{font-size:clamp(1.3rem,2vw,1.8rem);font-weight:600;line-height:1.25;letter-spacing:-.015em}
+.qs{margin-top:34px;border-top:1px solid var(--line)}
+.qs div{display:flex;gap:18px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:clamp(1rem,1.3vw,1.15rem)}
+.qs i{font-style:normal;font-size:12px;color:var(--green);font-weight:700;min-width:28px}
+
+/* marquee */
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0}
+.marquee-track{display:flex;width:max-content;animation:mq 30s linear infinite}
+.marquee-item{display:flex;align-items:center;gap:clamp(24px,3vw,48px);padding-right:clamp(24px,3vw,48px);font-size:clamp(1.4rem,2.6vw,2.4rem);font-weight:800;text-transform:uppercase;letter-spacing:-.035em;white-space:nowrap}
+.marquee-item .sep{font-size:.6em;color:var(--green)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* spreads strip */
+.peek{padding:clamp(80px,10vw,140px) 0 clamp(60px,8vw,100px);background:var(--night);color:#fff;overflow:hidden}
+.peek-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:clamp(30px,4vw,50px)}
+.peek h2{font-size:var(--fs-display);font-weight:800;text-transform:uppercase;letter-spacing:-.045em;line-height:.9}
+.peek-ctrl{display:flex;gap:8px}
+.peek-ctrl button{width:46px;height:46px;border:1px solid #ffffff33;border-radius:6px;font-size:18px;transition:background .25s,color .25s}
+.peek-ctrl button:hover{background:#fff;color:var(--navy)}
+.strip{display:flex;gap:clamp(14px,2vw,26px);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad) 26px;scrollbar-width:none;cursor:grab}
+.strip::-webkit-scrollbar{display:none}
+.strip.drag{cursor:grabbing;scroll-snap-type:none}
+.strip figure{flex:0 0 clamp(300px,46vw,760px);scroll-snap-align:start;position:relative}
+.strip figure .img{border-radius:8px;overflow:hidden;background:#fff;box-shadow:0 30px 60px #0008;aspect-ratio:16/9}
+.strip img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease);pointer-events:none}
+.strip figure:hover img{transform:scale(1.03)}
+.strip figcaption{display:flex;justify-content:space-between;margin-top:12px;font-size:12.5px;color:#cdd8f0}
+.strip figcaption b{color:#fff;font-weight:700;text-transform:uppercase;letter-spacing:.02em}
+.progress{margin:10px var(--pad) 0;height:2px;background:#ffffff22;position:relative}
+.progress i{position:absolute;left:0;top:0;bottom:0;background:var(--lime);width:0}
+
+/* quote */
+.quote{padding:clamp(80px,10vw,140px) var(--pad);text-align:center;max-width:1100px;margin:0 auto}
+.quote .qm{font-size:clamp(4rem,8vw,7rem);font-weight:900;line-height:.5;color:var(--green);display:block;height:.45em}
+.quote blockquote{font-size:clamp(1.3rem,2.4vw,2.1rem);font-weight:600;line-height:1.2;letter-spacing:-.02em}
+.quote cite{display:block;font-style:normal;margin-top:24px;font-size:13px;color:var(--muted)}
+.quote cite b{display:block;color:var(--navy);font-size:15px;text-transform:uppercase}
+
+/* final cta */
+.cta{position:relative;background:var(--navy);color:#fff;overflow:hidden;border-radius:22px;margin:0 clamp(12px,1.6vw,24px) clamp(12px,1.6vw,24px);padding:clamp(60px,8vw,110px) var(--pad);display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.cta h2{font-size:var(--fs-mega);font-weight:800;text-transform:uppercase;letter-spacing:-.05em;line-height:.86}
+.cta .side{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.cta .price{font-size:clamp(2.6rem,5vw,4.2rem)}
+.cta img{position:absolute;right:-6%;bottom:-18%;width:min(620px,52vw);opacity:.14;transform:rotate(-8deg);pointer-events:none}
+
+footer{background:var(--night);color:#fff}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;flex-wrap:wrap;font-size:13px;color:#cdd8f0}
+.foot nav{display:flex;gap:22px;flex-wrap:wrap}
+.foot a:hover{color:var(--lime)}
+
+/* sticky mobile bar */
+.buybar{position:fixed;left:12px;right:12px;bottom:12px;z-index:90;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 18px;border-radius:12px;background:#0a1838ee;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #ffffff22;color:#fff;transform:translateY(140%);transition:transform .6s var(--ease)}
+.buybar.on{transform:none}
+.buybar b{font-size:1.4rem;font-weight:900;letter-spacing:-.04em}
+.buybar small{display:block;font-size:11px;color:#cdd8f0;line-height:1.1}
+
+.lightbox{position:fixed;inset:0;z-index:300;background:#000e;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s;cursor:zoom-out;padding:4vw}
+.lightbox.on{opacity:1;visibility:visible}
+.lightbox img{max-width:100%;max-height:100%;border-radius:8px;transform:scale(.94);transition:transform .7s var(--ease)}
+.lightbox.on img{transform:none}
+
+@media (max-width:900px){
+  .shop{padding-top:100px}
+  .shop-grid,.inside-grid,.cta{grid-template-columns:1fr}
+  .panel{position:relative;top:0}
+  .peek-head{flex-direction:column;align-items:flex-start}
+  .strip figure{flex-basis:84vw}
+  .logo-text{display:none}
+  .thumbs{display:flex;overflow-x:auto;scrollbar-width:none;padding:2px}
+  .thumbs::-webkit-scrollbar{display:none}
+  .thumbs button{flex:0 0 64px}
+}
+@media (min-width:901px){.buybar{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.line>span,.fade{transform:none!important;opacity:1!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="mark" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 4c-6.5 0-10.5 4.8-10.5 10.6 0 4.2 2 7 4.4 8.8"/><path d="M20 4c6.5 0 10.5 4.8 10.5 10.6 0 4.2-2 7-4.4 8.8"/><path d="M14 23.4c-3 2.8-7 3.6-9.6 2.4"/><path d="M16.4 24.6c-1.2 4.2-4.4 7.8-8 8.6"/><path d="M19.2 25c-.2 4.6 1.4 8.6 5 10.6"/><path d="M22.6 24.6c1.8 3.6 5.2 6 9 6"/><path d="M26 23.4c3 1.6 6.6 1.6 9.2-.4"/></g><circle cx="16" cy="13" r="1.6" fill="currentColor"/><circle cx="24" cy="13" r="1.6" fill="currentColor"/><path d="M33 4l.9 2.1L36 7l-2.1.9L33 10l-.9-2.1L30 7l2.1-.9z" fill="currentColor"/></symbol></defs></svg>
+
+<header class="nav">
+  <div class="nav-bar">
+    <a class="back" href="/"><span>←</span>Home</a>
+    <a class="logo" href="/"><svg viewBox="0 0 40 40"><use href="#mark"/></svg><span class="logo-text">octopuses</span></a>
+    <a class="btn btn-lime" href="#purchase">$29.95 <span class="arr">↘</span></a>
+  </div>
+</header>
+
+<main>
+<!-- ============ PURCHASE ============ -->
+<section class="shop dark" id="purchase">
+  <div class="wrap">
+    <div class="crumbs fade"><a href="/">Home</a> / Buy the book</div>
+    <div class="shop-grid">
+      <div class="gallery fade d1">
+        <div class="stage" id="stage"><div class="glow"></div></div>
+        <div class="thumbs" id="thumbs"></div>
+        <div class="counter"><span id="count">01 / 09</span><div class="arrows"><button id="prev" aria-label="Previous image">←</button><button id="next" aria-label="Next image">→</button></div></div>
+      </div>
+
+      <aside class="panel reveal">
+        <div class="eyebrow">The world’s first book on octopuses</div>
+        <h1><span class="line"><span>Octopuses</span></span><span class="line"><span class="hl-lime">Underwater</span></span><span class="line"><span class="hl-lime">Wonders</span></span></h1>
+        <p class="by fade d2">by <b>Sheree Marris</b>, marine biologist</p>
+        <div class="price-row fade d3">
+          <div class="price">$29.95<small>AUD</small></div>
+          <div class="tags"><span>120+ pages</span><span>Full colour</span><span>World first</span></div>
+        </div>
+        <a class="btn btn-lime buy fade d3" id="buyBtn" href="https://www.octopusesbook.com/product-page/octopuses-underwater-wonders">Buy now <span class="arr">↘</span></a>
+        <p class="note fade d4">You’ll choose quantity and postage at our secure checkout. Price and postage are in AUD.</p>
+        <div class="mini fade d4">
+          <div><b>120+</b><span>pages</span></div>
+          <div><b>3</b><span>hearts per octopus</span></div>
+          <div><b>1</b><span>world first</span></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSIDE ============ -->
+<section class="inside">
+  <div class="wrap inside-grid">
+    <div class="reveal">
+      <div class="eyebrow">About the book</div>
+      <h2><span class="line"><span>What’s</span></span><span class="line"><span><span class="hl-green">inside</span></span></span></h2>
+      <div class="qs fade d2">
+        <div><i>Q1</i>Why does their brain keep growing?</div>
+        <div><i>Q2</i>Why are their mouths in their armpits?</div>
+        <div><i>Q3</i>How do they make the chameleon look like an amateur?</div>
+      </div>
+    </div>
+    <div class="reveal">
+      <p class="lead fade">Octopuses – Underwater Wonders is the world’s first book dedicated to… you guessed it, octopuses.</p>
+      <p class="fade d1">Over 120 colourful pages, readers will discover the breathtaking diversity of the planet’s most extraordinary animals, showcased by stunning photography and vivid storytelling.</p>
+      <p class="fade d2">From contortionists, cannibals, illusionists and even jelly wrestlers, it comically reveals how we have more in common with these otherworldly animals than we could have ever imagined, while answering fascinating questions about their downright bizarre biology.</p>
+      <a class="btn btn-navy fade d3" style="margin-top:30px" href="#purchase">Get your copy <span class="arr">↘</span></a>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+<!-- ============ SPREADS ============ -->
+<section class="peek dark">
+  <div class="wrap peek-head reveal">
+    <div><div class="eyebrow">Sneak peek</div><h2 style="margin-top:12px"><span class="line"><span>Flip through</span></span><span class="line"><span>the <span class="hl-lime">pages</span></span></span></h2></div>
+    <div class="peek-ctrl"><button id="sPrev" aria-label="Scroll back">←</button><button id="sNext" aria-label="Scroll forward">→</button></div>
+  </div>
+  <div class="strip" id="strip"></div>
+  <div class="progress"><i id="sBar"></i></div>
+</section>
+
+<!-- ============ QUOTE ============ -->
+<section class="quote reveal">
+  <span class="qm">“</span>
+  <blockquote class="fade">We hope this book promotes our passion for protecting our planet, creating positive change, and proving just how awesome octopuses really are.</blockquote>
+  <cite class="fade d2"><b>Greg Jackson</b>CEO, Octopus Energy</cite>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="cta dark reveal">
+  <img src="https://static.wixstatic.com/media/f931c5_e4626996247442e9b6026e9287360377~mv2.png/v1/fill/w_941,h_677,q_85,enc_auto/cover.png" alt="" aria-hidden="true">
+  <h2><span class="line"><span>Ready to</span></span><span class="line"><span><span class="hl-lime">dive in?</span></span></span></h2>
+  <div class="side fade d2">
+    <div class="price">$29.95<small style="font-size:.3em;color:var(--lime);margin-left:8px">AUD</small></div>
+    <a class="btn btn-lime" href="https://www.octopusesbook.com/product-page/octopuses-underwater-wonders">Buy now <span class="arr">↘</span></a>
+    <span style="font-size:12.5px;color:#cdd8f0">Secure checkout · Price and postage in AUD</span>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Octopuses – Underwater Wonders · Sheree Marris</span>
+    <nav><a href="/">Home</a><a href="/#species">Species</a><a href="/#author">Author</a><a href="/#contact">Contact</a><a href="mailto:sheree@shereemarris.com">sheree@shereemarris.com</a></nav>
+  </div>
+</footer>
+
+<div class="buybar" id="buybar"><div><small>Octopuses – Underwater Wonders</small><b>$29.95</b> <small style="display:inline">AUD</small></div><a class="btn btn-lime" href="https://www.octopusesbook.com/product-page/octopuses-underwater-wonders">Buy now <span class="arr">↘</span></a></div>
+<div class="lightbox" id="lightbox"><img alt=""></div>
+
+<script>
+(() => {
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const W = 'https://static.wixstatic.com/media/';
+const COVER = W + 'f931c5_e4626996247442e9b6026e9287360377~mv2.png/v1/fill/w_1300,h_935,q_90,enc_auto/cover.png';
+const spread = (id, w = 1400) => `${W}${id}~mv2.png/v1/fit/w_${w},h_${Math.round(w * .5625)},q_88,enc_auto/${id}.jpg`;
+const SPREADS = [
+  ['256101_47e21c8151124ecc990c74cde16fa9d4', 'Lord of the rings', 'Southern blue-ringed octopus'],
+  ['256101_22f48bd8740c49d09ed80416bc782c9b', 'Wonderful weirdos', 'Introduction'],
+  ['256101_f7affc3930fd4158b4b10bd5f3ac34d8', 'Clever suckers', 'Octopus intelligence'],
+  ['256101_ca6ec24258ed427793665e6d86247003', 'Drama queen', 'Blanket octopus'],
+  ['256101_d0dd9730a2364d0ab97651bd0856a04c', 'Gas bag', 'Argonaut'],
+  ['256101_f985e946caaa4184839868c25d71aec4', 'Pigment of your imagination', 'Colour change'],
+  ['256101_297b0d30ae444c8d8b0d92103d2d05bc', 'I like your style', 'Hairy octopus'],
+  ['256101_af43d1fd2c3a4f1dbb21b5a7bcf99d5f', 'Quick change artist', 'Camouflage'],
+  ['256101_4b117b0b457f43f5aa707885073b49cd', 'Octopus 101', 'Anatomy']
+];
+
+/* ---------- gallery ---------- */
+const stage = $('#stage'), thumbs = $('#thumbs');
+const items = [{ src: COVER, thumb: COVER, cover: true, alt: 'Octopuses – Underwater Wonders book, front and back cover' }]
+  .concat(SPREADS.slice(0, 8).map(([id, t]) => ({ src: spread(id), thumb: spread(id, 200), alt: `Book spread: ${t}` })));
+items.forEach((it, i) => {
+  const s = document.createElement('div'); s.className = 'slide' + (it.cover ? ' cover' : ' spread');
+  s.innerHTML = it.cover ? `<div class="tilt"><img src="${it.src}" alt="${it.alt}"></div>` : `<img src="${it.src}" alt="${it.alt}" loading="lazy">`;
+  stage.appendChild(s);
+  const b = document.createElement('button'); b.setAttribute('aria-label', 'Show image ' + (i + 1)); b.innerHTML = `<img src="${it.thumb}" alt="">`; b.onclick = () => show(i); thumbs.appendChild(b);
+});
+const slides = $$('.slide', stage), tbs = $$('button', thumbs);
+let cur = 0;
+function show(i) { cur = (i + items.length) % items.length; slides.forEach((s, k) => s.classList.toggle('on', k === cur)); tbs.forEach((b, k) => b.classList.toggle('on', k === cur)); $('#count').textContent = String(cur + 1).padStart(2, '0') + ' / ' + String(items.length).padStart(2, '0'); }
+$('#prev').onclick = () => show(cur - 1); $('#next').onclick = () => show(cur + 1);
+addEventListener('keydown', e => { if (e.key === 'ArrowRight') show(cur + 1); if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'Escape') lb.classList.remove('on'); });
+show(0);
+// 3D tilt on the cover
+const tilt = $('.tilt');
+stage.addEventListener('pointermove', e => { const r = stage.getBoundingClientRect(); const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; tilt.style.transform = `rotateY(${x * 14}deg) rotateX(${-y * 10}deg)`; });
+stage.addEventListener('pointerleave', () => tilt.style.transform = '');
+
+/* ---------- lightbox ---------- */
+const lb = $('#lightbox');
+const openLb = src => { lb.querySelector('img').src = src; lb.classList.add('on'); };
+stage.addEventListener('click', e => { if (e.target.tagName === 'IMG') openLb(e.target.src); });
+lb.onclick = () => lb.classList.remove('on');
+
+/* ---------- marquee ---------- */
+const mq = ['120+ pages', 'Contortionists', 'Illusionists', 'Jelly wrestlers', 'Cannibals', '1 world first'].map(t => `<span class="marquee-item">${t}<span class="sep">↘</span></span>`).join('');
+$('#marquee').innerHTML = mq + mq;
+
+/* ---------- spreads strip (drag + buttons + progress) ---------- */
+const strip = $('#strip');
+strip.innerHTML = SPREADS.map(([id, t, sub], i) => `<figure><div class="img"><img src="${spread(id, 1200)}" alt="Book spread: ${t}" loading="lazy" draggable="false"></div><figcaption><b>${t}</b><span>${String(i + 1).padStart(2, '0')} · ${sub}</span></figcaption></figure>`).join('');
+const step = () => strip.querySelector('figure').offsetWidth + 20;
+$('#sNext').onclick = () => strip.scrollBy({ left: step(), behavior: 'smooth' });
+$('#sPrev').onclick = () => strip.scrollBy({ left: -step(), behavior: 'smooth' });
+strip.addEventListener('scroll', () => { $('#sBar').style.width = (strip.scrollLeft / (strip.scrollWidth - strip.clientWidth) * 100) + '%'; }, { passive: true });
+let down = false, sx = 0, sl = 0, moved = 0;
+strip.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; moved = 0; sx = e.clientX; sl = strip.scrollLeft; strip.classList.add('drag'); });
+addEventListener('pointermove', e => { if (!down) return; moved = Math.abs(e.clientX - sx); strip.scrollLeft = sl - (e.clientX - sx); });
+addEventListener('pointerup', () => { if (!down) return; down = false; strip.classList.remove('drag'); });
+strip.addEventListener('click', e => { const f = e.target.closest('figure'); if (f && moved < 6) openLb(f.querySelector('img').src); });
+
+/* ---------- reveals ---------- */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); $$('.line,.fade', e.target).forEach(x => x.classList.add('in')); io.unobserve(e.target); } }), { threshold: .15 });
+$$('.reveal, .fade, .gallery').forEach(el => io.observe(el));
+requestAnimationFrame(() => $$('.shop .line, .shop .fade').forEach(el => el.classList.add('in')));
+
+/* ---------- sticky buy bar (mobile) shows whenever the main Buy button is off screen ---------- */
+const bar = $('#buybar');
+new IntersectionObserver(([e]) => bar.classList.toggle('on', !e.isIntersecting), { threshold: 0 }).observe($('#buyBtn'));
+})();
+</script>
+</body>
+</html>
