@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Octopuses – Underwater Wonders · by Sheree Marris</title>
+<meta name="description" content="The world's first book dedicated to octopuses. By marine biologist Sheree Marris.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://static.wixstatic.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400..900;1,400..500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1b3a8c;--navy-2:#22489e;--night:#0a1838;--abyss:#04101f;--kelp:#014255;--green:#b31e8d;--sun:#f0b04a;--lime:#5dcbec;--coral:#ef8fae;--sky:#3fb7e1;--mist:#fbc8b4;--paper:#f4f4f4;--page:#f7f2ed;--ember:#e8742c;--white:#fff;--ink-red:#e21c21;--fg:var(--navy);--muted:#4a5f80;--line:#1b3a8c29;--line-strong:#1b3a8c8c;--line-light:#ffffff22;--font:"Inter Tight","Helvetica Neue",Arial,system-ui,sans-serif;--fs-mega:clamp(3.4rem,9.2vw,9.5rem);--fs-display:clamp(2.6rem,6vw,5.6rem);--fs-h1:clamp(2rem,3.8vw,3.4rem);--fs-h2:clamp(1.45rem,2.3vw,2.1rem);--fs-h3:clamp(1.15rem,1.4vw,1.35rem);--fs-body:1.0625rem;--fs-small:.875rem;--fs-micro:.72rem;--r-tag:999px;--r-card:14px;--r-panel:22px;--ease-radiate:cubic-bezier(.16,1,.3,1);--ease-settle:cubic-bezier(.65,0,.35,1);--ease-breathe:cubic-bezier(.37,0,.63,1);--t-fast:.25s;--t-base:.6s;--t-slow:1.2s;--pad:clamp(20px,4vw,96px);--maxw:1600px}*{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%}body{font-family:var(--font);font-size:var(--fs-body);line-height:1.55;color:var(--fg);background:var(--page);-webkit-font-smoothing:antialiased;overflow-x:hidden}body.locked{overflow:hidden}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}img,svg,canvas{display:block}::selection{background:var(--lime);color:var(--navy)}.wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad)}.eyebrow{font-size:var(--fs-small);font-weight:500;color:var(--muted);letter-spacing:.01em}.dark .eyebrow{color:#cdd8f0}.hl-green{color:var(--green)}.hl-lime{color:var(--lime)}.hl-ember{color:var(--ember)}.hl-coral{color:var(--coral)}.display{font-weight:800;text-transform:uppercase;letter-spacing:-.04em;line-height:.88}.h-sec{font-size:var(--fs-h2);font-weight:800;text-transform:uppercase;letter-spacing:-.035em;line-height:1.05}.underline-bar{display:block;width:44px;height:2px;background:var(--green);margin-top:14px;transform-origin:left;transform:scaleX(0);transition:transform 1s var(--ease-radiate) .2s}.in .underline-bar,.underline-bar.in{transform:scaleX(1)}.btn{display:inline-flex;align-items:center;gap:14px;height:48px;padding:0 20px;border-radius:6px;font-size:13.5px;font-weight:700;text-transform:uppercase;letter-spacing:.01em;transition:background var(--t-fast),color var(--t-fast),border-color var(--t-fast),transform .4s var(--ease-radiate);will-change:transform;white-space:nowrap}.btn .arr{display:inline-block;transition:transform .4s var(--ease-radiate)}.btn:hover .arr{transform:translate(3px,3px)}.btn-lime{background:var(--lime);color:var(--navy)}.btn-lime:hover{background:#fff}.btn-ghost{border:1px solid #ffffff55;color:#fff}.btn-ghost:hover{background:#fff;color:var(--navy);border-color:#fff}.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--green)}.line{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}.line>span{display:inline-block;transform:translateY(105%);transition:transform 1.1s var(--ease-radiate)}.in .line>span,.line.in>span{transform:none}.line:nth-child(2)>span{transition-delay:.08s}.line:nth-child(3)>span{transition-delay:.16s}.line:nth-child(4)>span{transition-delay:.24s}.fade{opacity:0;transform:translateY(24px);transition:opacity 1s var(--ease-radiate),transform 1s var(--ease-radiate)}.fade.in,.in .fade{opacity:1;transform:none}.d1{transition-delay:.1s!important}.d2{transition-delay:.2s!important}.d3{transition-delay:.3s!important}.d4{transition-delay:.4s!important}#intro{position:fixed;inset:0;z-index:200;background:var(--night);color:#fff;display:flex;flex-direction:column;transition:opacity .9s var(--ease-settle),visibility .9s}#intro.gone{opacity:0;visibility:hidden;pointer-events:none}#intro canvas{position:absolute;inset:0;width:100%;height:100%}.intro-top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:28px var(--pad)}.skip{border:1px solid #ffffff66;border-radius:6px;padding:10px 16px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;transition:background .25s,color .25s}.skip:hover{background:#fff;color:var(--night)}.intro-caption{position:absolute;left:0;right:0;top:53%;text-align:center;font-size:clamp(1.1rem,2vw,1.6rem);font-style:italic;font-weight:400;z-index:2;opacity:0;transition:opacity .5s}.intro-caption.on{opacity:1}.timeline{position:absolute;left:0;right:0;top:63%;height:80px;z-index:2;overflow:hidden}.tl-track{position:absolute;left:0;top:22px;height:1px;width:400%;background:#ffffff40;will-change:transform}.tl-tick{position:absolute;top:-6px;width:1px;height:12px;background:#ffffff40}.tl-major{position:absolute;top:-16px;width:1px;height:32px;background:#ffffff80}.tl-label{position:absolute;top:26px;transform:translateX(-50%);text-align:center;white-space:nowrap;font-size:12px;color:#ffffff70;transition:color .4s}.tl-label b{display:block;font-size:14px;font-weight:700;color:#ffffffa0}.tl-label.on{color:#fff}.tl-label.on b{color:var(--lime)}.tl-dot{position:absolute;left:50%;top:13px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px #5dcbec40,0 0 24px var(--lime)}.intro-count{position:absolute;left:0;right:0;bottom:6vh;text-align:center;z-index:2}.intro-count .num{font-size:clamp(2.4rem,7vw,5.6rem);font-weight:800;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}.intro-count .sub{font-size:14px;color:#cdd8f0;margin-top:6px}.nav{position:fixed;top:14px;left:50%;z-index:100;width:min(620px,calc(100% - 28px));transform:translate(-50%,0);transition:transform .7s var(--ease-radiate)}.nav.hide{transform:translate(-50%,-140%)}.nav-bar{display:flex;align-items:center;justify-content:space-between;height:52px;padding:0 6px 0 16px;border-radius:10px;background:#1b3a8ccc;backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border:1px solid #ffffff1a;color:#fff;position:relative;z-index:2}.menu-btn{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;height:40px}.burger{width:16px;height:10px;position:relative}.burger i{position:absolute;left:0;right:0;height:1.5px;background:#fff;transition:transform .5s var(--ease-radiate),top .5s var(--ease-radiate)}.burger i:first-child{top:0}.burger i:last-child{top:8px}.nav.open .burger i:first-child{top:4px;transform:rotate(45deg)}.nav.open .burger i:last-child{top:4px;transform:rotate(-45deg)}.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:17px;letter-spacing:-.03em;text-transform:lowercase}.logo svg{width:22px;height:22px}.nav .btn{height:40px;padding:0 14px;font-size:12px}.nav-panel{position:absolute;left:0;right:0;top:0;padding:72px 24px 18px;border-radius:12px;background:var(--navy);color:#fff;clip-path:inset(0 0 100% 0 round 12px);transition:clip-path .8s var(--ease-radiate);box-shadow:0 30px 60px #0006}.nav.open .nav-panel{clip-path:inset(0 0 0 0 round 12px)}.nav-panel ul{list-style:none;text-align:center}.nav-panel li{overflow:hidden}.nav-panel li a{display:inline-block;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;text-transform:uppercase;letter-spacing:-.035em;line-height:1.12;transform:translateY(110%);transition:transform .8s var(--ease-radiate),color .25s}.nav.open .nav-panel li a{transform:none}.nav-panel li a:hover{color:var(--lime)}.nav-panel li:nth-child(2) a{transition-delay:.04s}.nav-panel li:nth-child(3) a{transition-delay:.08s}.nav-panel li:nth-child(4) a{transition-delay:.12s}.nav-panel li:nth-child(5) a{transition-delay:.16s}.nav-panel li:nth-child(6) a{transition-delay:.2s}.nav-panel li:nth-child(7) a{transition-delay:.24s}.nav-foot{display:flex;justify-content:space-between;margin-top:22px;padding-top:14px;border-top:1px solid #ffffff1f;font-size:12px;color:#cdd8f0}.nav-foot a:hover,.nav-foot button:hover{color:var(--lime)}.hero{position:relative;height:100vh;min-height:640px;background:radial-gradient(120% 90% at 50% 40%,#0d5a7a 0%,#1b3a8c 40%,#0a1838 100%);color:#fff;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center}.collage{position:absolute;inset:0;pointer-events:none}.c-item{position:absolute;will-change:transform;opacity:0;transition:opacity 1.4s var(--ease-radiate)}.hero.in .c-item{opacity:1}.c-item .float{animation:bob var(--dur,7s) var(--ease-breathe) infinite alternate}@keyframes bob{from{transform:translateY(-8px) rotate(var(--r0,-2deg))}to{transform:translateY(10px) rotate(var(--r1,2deg))}}.c-page{border-radius:6px;box-shadow:0 20px 50px #0008;overflow:hidden;background:#fff}.c-page img{width:100%;height:100%;object-fit:cover}.hero-content{position:relative;z-index:3;padding:0 20px}.hero-mark{width:74px;height:74px;margin:0 auto 18px;opacity:0;transform:scale(.8);transition:opacity 1s var(--ease-radiate) .1s,transform 1s var(--ease-radiate) .1s}.hero.in .hero-mark{opacity:1;transform:none}.hero h1{font-size:clamp(3rem,7.6vw,7.8rem);font-weight:800;text-transform:uppercase;letter-spacing:-.045em;line-height:.9}.hero p{max-width:440px;margin:22px auto 30px;color:#dfe8f4;font-size:var(--fs-body)}.hero .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.scroll-hint{position:absolute;right:var(--pad);bottom:24px;z-index:3;font-size:12px;padding:8px 12px;border-radius:6px;background:#0a1838aa;border:1px solid #ffffff22}.hero-fade{position:absolute;left:0;right:0;bottom:0;height:22vh;background:linear-gradient(to bottom,transparent,#0a183840);pointer-events:none;z-index:2}.claims{position:relative;padding:clamp(80px,12vw,160px) 0 clamp(70px,9vw,120px);background:var(--page)}.gridlines{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(to right,var(--line) 1px,transparent 1px);background-size:calc((100% - 2*var(--pad))/6) 100%;background-position:var(--pad) 0;opacity:.55;mask-image:linear-gradient(to bottom,transparent,#000 15%,#000 85%,transparent)}.claims-head{margin-bottom:clamp(40px,6vw,80px)}.claim{position:relative;display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px;padding:clamp(28px,4vw,52px) 0;border-top:1px solid var(--line)}.claim:last-of-type{border-bottom:1px solid var(--line)}.claim h3{font-size:var(--fs-display);font-weight:800;text-transform:uppercase;letter-spacing:-.045em;line-height:.9}.claim .src{margin-top:16px;font-size:var(--fs-small);color:var(--muted)}.claim .art{width:clamp(120px,16vw,240px);opacity:0;transform:translateX(40px) scale(.94);filter:blur(6px);transition:opacity 1.2s var(--ease-radiate),transform 1.2s var(--ease-radiate),filter 1.2s var(--ease-radiate)}.claim.in .art{opacity:1;transform:none;filter:none}.claims-outro{max-width:440px;margin:clamp(60px,8vw,110px) auto 0;text-align:center;font-size:clamp(1.15rem,1.7vw,1.5rem);line-height:1.3;font-weight:500}.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--page);padding:20px 0}.marquee-track{display:flex;width:max-content;will-change:transform}.marquee-item{display:flex;align-items:center;gap:clamp(24px,3vw,48px);padding-right:clamp(24px,3vw,48px);font-size:clamp(1.4rem,2.6vw,2.4rem);font-weight:800;text-transform:uppercase;letter-spacing:-.035em;white-space:nowrap}.marquee-item .sep{font-size:.6em;color:var(--green)}.how-outer{padding:clamp(16px,2vw,28px);background:var(--page)}.how{position:relative;background:var(--navy);color:#fff;border-radius:var(--r-panel)}.how-intro{padding:clamp(70px,9vw,130px) var(--pad) clamp(40px,5vw,60px)}.how-intro h2{font-size:var(--fs-display);font-weight:800;text-transform:uppercase;letter-spacing:-.045em;line-height:.9}.how-intro p{max-width:460px;margin-top:20px;color:#cdd8f0}.how-pin{height:340vh;position:relative}.how-stage{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:minmax(300px,1fr) 1.3fr;align-items:center;padding:0 var(--pad);overflow:hidden}.how-stage canvas{position:absolute;right:0;top:0;width:62%;height:100%}.steps-tabs{position:absolute;top:clamp(80px,12vh,120px);left:var(--pad);display:flex;gap:14px;font-size:12px}.steps-tabs button{position:relative;padding-top:10px;color:#ffffff70;transition:color .4s;min-width:70px;text-align:left}.steps-tabs button::before{content:"";position:absolute;top:0;left:0;right:0;height:1.5px;background:#ffffff30}.steps-tabs button::after{content:"";position:absolute;top:0;left:0;height:1.5px;width:var(--p,0%);background:var(--lime)}.steps-tabs button.on{color:#fff}.step-copy{position:relative;z-index:2;max-width:440px}.step-copy h3{font-size:clamp(2.6rem,5.6vw,5rem);font-weight:800;text-transform:uppercase;letter-spacing:-.045em;line-height:.9;font-variant-numeric:tabular-nums}.step-copy p{margin-top:18px;color:#dfe8f4;min-height:7.5em}.stats{display:grid;grid-template-columns:repeat(2,auto);justify-content:start;gap:16px 48px;margin-top:10px}.stat b{display:block;font-size:clamp(1.8rem,2.6vw,2.4rem);font-weight:800;letter-spacing:-.03em;line-height:1}.stat span{font-size:12px;color:#cdd8f0}.step-specimen{position:absolute;right:var(--pad);bottom:clamp(30px,6vh,60px);z-index:2;font-size:13px;color:#cdd8f0}.step-specimen i{color:var(--lime);font-size:clamp(1rem,1.4vw,1.3rem);margin-right:10px}.species-pin{position:relative;height:420vh;background:var(--page)}.species-stage{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}.species-head{display:flex;align-items:flex-end;justify-content:center;gap:24px;padding:0 var(--pad);margin-bottom:clamp(20px,3vh,36px)}.species-head h2{font-size:var(--fs-display);font-weight:800;text-transform:uppercase;letter-spacing:-.045em;line-height:.9;text-align:center}.species-head small{font-size:12px;color:var(--muted);padding-bottom:6px;white-space:nowrap}.cards{display:flex;gap:clamp(16px,2vw,28px);padding:0 var(--pad);will-change:transform}.card{flex:0 0 clamp(280px,27vw,380px);background:#fbfaf6;border:1px solid var(--line);border-radius:4px;box-shadow:0 1px 0 #0001,0 18px 40px #1b3a8c1a;position:relative;font-size:14px;transform:rotate(var(--tilt,0deg));transition:transform .6s var(--ease-radiate),box-shadow .6s}.card:hover{transform:rotate(0) translateY(-6px);box-shadow:0 30px 60px #1b3a8c26}.card::before{content:"";position:absolute;top:-1px;left:-1px;right:-1px;height:4px;background:var(--c,var(--coral));border-radius:4px 4px 0 0}.card-top{display:flex;justify-content:space-between;padding:14px 16px 10px;font-size:11.5px;font-weight:600}.card-top span:last-child{color:var(--muted);font-weight:500}.card-img{margin:0 16px;height:clamp(140px,22vh,210px);border:1px solid var(--line);background-color:#fff;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:18px 18px;display:flex;align-items:center;justify-content:center}.card-img svg{height:86%;width:auto}.card h4{padding:14px 16px 6px;font-size:clamp(1.5rem,2vw,2rem);font-weight:800;text-transform:uppercase;letter-spacing:-.04em;line-height:1}.card dl{margin:0 16px;display:grid;grid-template-columns:76px 1fr}.card dt,.card dd{padding:7px 0;border-top:1px solid var(--line);font-size:12.5px}.card dt{color:var(--muted)}.card dd{font-weight:600;font-variant-numeric:tabular-nums}.card dd i{font-weight:500}.card dd.tag::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--navy);margin-right:8px;vertical-align:middle}.card p{padding:10px 16px 14px;border-top:1px solid var(--line);margin:0 16px;padding-left:0;padding-right:0;line-height:1.45;color:var(--navy)}.card-foot{display:flex;justify-content:space-between;padding:10px 16px;border-top:1px dashed var(--line-strong);font-size:11.5px;color:var(--muted)}.card-foot i{color:var(--navy)}.species-progress{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(20px,4vh,40px);height:2px;background:var(--line)}.species-progress i{position:absolute;left:0;top:0;bottom:0;background:var(--navy);width:0}.proof{padding:clamp(80px,10vw,150px) 0;position:relative}.proof-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,90px);align-items:center}.bignum{display:flex;align-items:flex-start;font-weight:900;letter-spacing:-.06em;line-height:.78;font-size:clamp(9rem,22vw,20rem);color:var(--navy);font-variant-numeric:tabular-nums}.bignum .x{color:var(--ember);font-size:.3em;margin:.25em .08em 0 0;line-height:1}.proof h3{font-size:var(--fs-h1);font-weight:800;text-transform:uppercase;letter-spacing:-.04em;line-height:.95;margin-top:18px}.proof p{margin-top:22px;max-width:470px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.chip{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid var(--line);border-radius:var(--r-tag);font-size:12px;font-weight:600;background:#fff}.chip::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--navy)}.chart-card{background:var(--navy);color:#fff;border-radius:var(--r-card);padding:clamp(22px,3vw,36px);box-shadow:0 40px 80px #1b3a8c40;transform:translateY(40px) rotate(1.5deg);opacity:0;transition:transform 1.3s var(--ease-radiate),opacity 1.3s var(--ease-radiate)}.chart-card.in{transform:rotate(1.5deg);opacity:1}.chart-card .eyebrow{color:#cdd8f0}.chart-card h4{font-size:var(--fs-h2);font-weight:800;text-transform:uppercase;letter-spacing:-.035em;line-height:1;margin:14px 0 18px}.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;font-weight:600;margin-bottom:12px}.legend span{display:flex;align-items:center;gap:8px}.legend span::before{content:"";width:22px;height:3px;border-radius:2px;background:var(--c)}.chart-card svg{width:100%;height:auto;overflow:visible}.chart-card small{display:block;margin-top:14px;font-size:11.5px;color:#cdd8f0}.draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);transition:stroke-dashoffset 2.2s var(--ease-settle)}.chart-card.in .draw{stroke-dashoffset:0}.inside{padding:clamp(70px,9vw,130px) 0}.inside-head h2{font-size:var(--fs-display);font-weight:800;text-transform:uppercase;letter-spacing:-.045em;line-height:.9;margin-top:12px}.rows{margin-top:clamp(40px,6vw,80px)}.row{display:grid;grid-template-columns:1.1fr 1.2fr 1.4fr 160px;gap:clamp(16px,3vw,48px);align-items:center;padding:clamp(22px,3vw,36px) 0;border-top:1px solid var(--line)}.row:last-child{border-bottom:1px solid var(--line)}.row h4{font-size:var(--fs-h2);font-weight:800;text-transform:uppercase;letter-spacing:-.035em;line-height:1}.row h4 em{display:block;font-size:var(--fs-small);font-weight:500;text-transform:none;letter-spacing:0;font-style:italic;margin-top:6px;color:var(--green)}.row p{font-size:15px}.meter{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-size:11px;color:var(--muted)}.meter .m>div{height:6px;border-radius:3px;background:#1b3a8c18;overflow:hidden;margin-bottom:8px}.meter .m>div i{display:block;height:100%;width:0;background:var(--green);border-radius:3px;transition:width 1.2s var(--ease-radiate)}.row.in .meter .m>div i{width:var(--w)}.meter label:nth-child(3){text-align:center}.meter label:nth-child(3n){text-align:right}.meter .m{display:flex;flex-direction:column}.meter .m:nth-child(2){align-items:center}.meter .m:nth-child(3){align-items:flex-end}.meter .m div{width:100%}.row .thumb{width:160px;height:110px;border-radius:6px;overflow:hidden;box-shadow:0 10px 30px #1b3a8c26;transform:rotate(var(--tilt,2deg)) scale(.9);opacity:0;transition:transform 1s var(--ease-radiate) .15s,opacity 1s var(--ease-radiate) .15s}.row.in .thumb{transform:rotate(var(--tilt,2deg));opacity:1}.row .thumb img{width:100%;height:100%;object-fit:cover}.scale{padding:clamp(70px,9vw,130px) 0 clamp(60px,8vw,110px)}.scale-top{display:grid;grid-template-columns:1.6fr 1fr;gap:30px;align-items:end}.scale h2{font-size:var(--fs-mega);font-weight:800;text-transform:uppercase;letter-spacing:-.05em;line-height:.86;margin-top:10px}.scale-sub{display:grid;grid-template-columns:1fr auto;align-items:end;gap:24px;margin-top:clamp(36px,5vw,60px)}.scale-sub p{max-width:420px}.total{text-align:right}.total small{display:block;font-size:12px;color:var(--muted)}.total b{display:block;font-size:clamp(2.6rem,6vw,5rem);font-weight:900;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}.bars{margin-top:clamp(30px,4vw,50px)}.axis{display:grid;grid-template-columns:repeat(4,1fr) 0;margin-left:clamp(120px,18vw,260px);font-size:11.5px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:8px}.axis span:last-child{position:relative}.axis span:last-child b{position:absolute;right:0;font-weight:400;white-space:nowrap}.bar-row{display:grid;grid-template-columns:clamp(120px,18vw,260px) 1fr;align-items:center;border-bottom:1px solid var(--line);min-height:84px}.bar-row .val{font-size:clamp(1.6rem,3vw,2.6rem);font-weight:900;letter-spacing:-.04em;color:#1b3a8c40;transition:color .6s;font-variant-numeric:tabular-nums}.bar-row.on .val{color:var(--navy)}.bar-wrap{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center;padding:14px 0}.bar{height:16px;background:#1b3a8c12;border-radius:2px;position:relative;overflow:hidden}.bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--navy);border-radius:2px;transition:width 1.4s var(--ease-radiate)}.bar-row.on .bar i{width:var(--w)}.bar-row.first .bar i{background:var(--ember)}.bar-meta{margin-top:10px;font-size:12px;opacity:0;transform:translateY(6px);transition:opacity .8s .3s,transform .8s .3s}.bar-row.on .bar-meta{opacity:1;transform:none}.bar-meta b{font-weight:800;text-transform:uppercase;letter-spacing:-.01em;font-size:13px}.bar-meta span{color:var(--muted);margin-left:8px}.scale-note{margin-top:16px;font-size:12px;color:var(--muted)}.band{background:var(--navy);color:#fff;padding:clamp(70px,9vw,120px) 0 0;position:relative;overflow:hidden}.quote{max-width:1000px;margin:0 auto;text-align:center;padding:0 var(--pad)}.quote .qm{font-size:clamp(4rem,8vw,7rem);font-weight:900;line-height:.5;color:var(--lime);display:block;height:.45em}.quote blockquote{font-size:clamp(1.3rem,2.4vw,2.1rem);font-weight:600;line-height:1.2;letter-spacing:-.02em}.quote blockquote .w{opacity:.18;transition:opacity .4s}.quote blockquote .w.on{opacity:1}.quote cite{display:block;font-style:normal;margin-top:26px;font-size:13px;color:#cdd8f0}.quote cite b{display:block;color:#fff;font-size:15px;text-transform:uppercase;letter-spacing:.02em}.logos-band{margin-top:clamp(60px,8vw,100px);border-top:1px solid var(--line-light);padding:28px 0;display:flex;align-items:center;gap:0}.logos-label{flex:0 0 auto;padding:0 var(--pad);font-size:12px;color:#cdd8f0;white-space:nowrap}.logos-mask{flex:1;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}.logos-track{display:flex;align-items:center;gap:80px;width:max-content;animation:scrollx 32s linear infinite}.logos-track img{height:44px;width:auto;opacity:.9}@keyframes scrollx{to{transform:translateX(-50%)}}.author{padding:clamp(80px,10vw,150px) 0}.author-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,110px);align-items:center}.portrait{position:relative;border-radius:var(--r-card);overflow:hidden;aspect-ratio:4/5;background:var(--navy)}.portrait img{width:100%;height:100%;object-fit:cover;object-position:center 20%;filter:grayscale(1) contrast(1.05);mix-blend-mode:luminosity;transform:scale(1.15);transition:transform 1.6s var(--ease-radiate)}.portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,#b31e8daa,#1b3a8ccc);mix-blend-mode:multiply}.portrait.in img{transform:scale(1)}.portrait .tag{position:absolute;left:16px;bottom:16px;z-index:2;background:var(--lime);color:var(--navy);font-size:12px;font-weight:700;padding:6px 10px;border-radius:4px;text-transform:uppercase}.author h2{font-size:var(--fs-display);font-weight:800;text-transform:uppercase;letter-spacing:-.045em;line-height:.9;margin:12px 0 26px}.author p+p{margin-top:16px}.awards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:30px}.awards div{background:var(--page);padding:16px}.awards b{display:block;font-size:clamp(1.6rem,2.4vw,2.2rem);font-weight:900;letter-spacing:-.04em;line-height:1}.awards span{font-size:12px;color:var(--muted)}.finale{position:relative;background:var(--night);color:#fff;padding:clamp(90px,10vw,140px) 0 0;overflow:hidden}.drifters{position:absolute;inset:0;pointer-events:none}.drifter{position:absolute;opacity:.22;filter:blur(3px);animation:drift var(--d,30s) linear infinite}@keyframes drift{from{transform:translate(0,0) rotate(0)}50%{transform:translate(var(--dx,40px),var(--dy,-60px)) rotate(8deg)}to{transform:translate(0,0) rotate(0)}}.panel{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1.2fr;border:1px solid var(--line-light);border-radius:var(--r-card);background:#1b3a8c66;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}.panel-l{padding:clamp(26px,3vw,44px);border-right:1px solid var(--line-light);display:flex;flex-direction:column;justify-content:space-between;gap:40px}.panel-l h2{font-size:var(--fs-h1);font-weight:800;text-transform:uppercase;letter-spacing:-.04em;line-height:.95;margin:12px 0 16px}.panel-l p{color:#dfe8f4;max-width:360px}.kv small{display:block;font-size:11.5px;color:#cdd8f0;margin-bottom:4px}.kv+.kv{margin-top:18px}.kv .copy-row{display:flex;align-items:center;gap:10px}.kv a{color:var(--lime);font-weight:600;border-bottom:1px solid #5dcbec55}.copy-btn{font-size:11px;padding:4px 8px;border-radius:4px;background:#ffffff1a;transition:background .25s}.copy-btn:hover{background:#ffffff33}.panel-r{padding:clamp(26px,3vw,44px)}.seg{display:flex;flex-wrap:wrap;border:1px solid var(--line-light);border-radius:6px;overflow:hidden;width:max-content;max-width:100%;margin:8px 0 26px}.seg button{padding:12px 16px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.02em;border-right:1px solid var(--line-light);transition:background .3s,color .3s}.seg button:last-child{border-right:0}.seg button.on{background:var(--lime);color:var(--navy)}.seg button:not(.on):hover{background:#ffffff14}.fields{display:grid;grid-template-columns:1fr 1fr;gap:22px 24px}.field{display:flex;flex-direction:column}.field.full{grid-column:1/-1}.field label{font-size:11.5px;color:#cdd8f0;margin-bottom:4px}.field label i{opacity:.6;font-style:normal;margin-left:6px}.field input,.field textarea{background:none;border:0;border-bottom:1px solid var(--line-light);color:#fff;font:inherit;font-size:clamp(1rem,1.3vw,1.2rem);padding:8px 0 10px;outline:none;transition:border-color .3s}.field textarea{resize:none;height:110px}.field input::placeholder,.field textarea::placeholder{color:#ffffff55}.field input:focus,.field textarea:focus{border-color:var(--lime)}.form-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:30px;flex-wrap:wrap;font-size:12px;color:#cdd8f0}footer{position:relative;z-index:2;margin-top:clamp(70px,9vw,120px);border-top:1px solid var(--line-light)}.foot-1{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;flex-wrap:wrap}.foot-1 .tagline{display:flex;align-items:center;gap:14px;font-weight:600;max-width:320px;line-height:1.25}.foot-1 .tagline svg{width:34px;height:34px;flex:0 0 auto}.foot-1 nav{display:flex;gap:24px;font-size:14px;flex-wrap:wrap}.foot-1 nav a:hover{color:var(--lime)}.foot-2{display:flex;justify-content:space-between;padding:16px 0 26px;border-top:1px solid var(--line-light);font-size:12px;color:#cdd8f0;flex-wrap:wrap;gap:10px}.foot-2 a:hover{color:var(--lime)}.plate{position:relative;height:115vh;min-height:620px;background:var(--night);overflow:hidden;color:#fff}.plate-media{position:absolute;inset:0;clip-path:inset(var(--ci,8%) var(--ci,8%) var(--ci,8%) var(--ci,8%) round var(--cr,22px));will-change:clip-path}.plate-media img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;transform:scale(var(--sc,1.25)) translateY(var(--ty,0));will-change:transform}.plate-media::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#0a1838e6 0%,#0a183866 28%,transparent 55%)}.plate-cap{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(40px,9vh,90px);z-index:2;display:grid;grid-template-columns:1fr auto;align-items:end;gap:30px}.plate-cap h2{font-size:var(--fs-mega);font-weight:800;text-transform:uppercase;letter-spacing:-.05em;line-height:.86}.plate-cap .meta{text-align:right;font-size:13px;color:#dfe8f4;max-width:280px}.plate-cap .meta b{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--lime);margin-bottom:6px}.plate-tag{position:absolute;top:clamp(80px,12vh,120px);left:var(--pad);z-index:2;display:flex;gap:10px;align-items:center;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:var(--to,0);transition:opacity .4s}.plate-tag i{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime)}.plate--top .plate-media::after{background:linear-gradient(to bottom,#0a1838cc 0%,transparent 40%),linear-gradient(to top,#0a1838e6 0%,transparent 45%)}.plate--cta .plate-cap{grid-template-columns:1fr;justify-items:center;text-align:center;bottom:50%;transform:translateY(50%)}.plate--cta .plate-cap h2{font-size:var(--fs-display)}.plate--cta .plate-media::after{background:radial-gradient(60% 50% at 50% 50%,#0a183880,#0a183826 75%,#0a183866)}.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.4vw,20px);padding:clamp(10px,1.4vw,20px);background:#000}.duo figure{position:relative;height:min(100vh,900px);min-height:520px;overflow:hidden;border-radius:var(--r-card);background:#000;cursor:zoom-in}.duo img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);opacity:0;transition:transform 1.8s var(--ease-radiate),opacity 1.4s var(--ease-radiate)}.duo figure.in img{transform:scale(1);opacity:1}.duo figure:hover img{transform:scale(1.05);transition-duration:1.2s}.duo figcaption{position:absolute;left:24px;right:24px;bottom:24px;display:flex;justify-content:space-between;align-items:end;gap:16px;color:#fff}.duo figcaption h3{font-size:var(--fs-h1);font-weight:800;text-transform:uppercase;letter-spacing:-.04em;line-height:.9}.duo figcaption p{font-size:13px;color:#dfe8f4;max-width:240px;transform:translateY(10px);opacity:0;transition:all .6s var(--ease-radiate)}.duo figure:hover figcaption p,.duo figure.in figcaption p{opacity:1;transform:none}.duo .num{position:absolute;top:22px;left:24px;font-size:12px;font-weight:600;color:#fff;letter-spacing:.06em}.lightbox{position:fixed;inset:0;z-index:300;background:#000e;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s;cursor:zoom-out;padding:4vw}.lightbox.on{opacity:1;visibility:visible}.lightbox img{max-width:100%;max-height:100%;border-radius:8px;transform:scale(.94);transition:transform .7s var(--ease-radiate)}.lightbox.on img{transform:none}.lightbox span{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#fff;font-size:13px}@media (max-width:900px){.duo{grid-template-columns:1fr}.duo figure{height:80vh}.plate-cap{grid-template-columns:1fr}.plate-cap .meta{text-align:left}}@media (max-width:900px){.how-stage{grid-template-columns:1fr;align-content:end;padding-bottom:16vh}.how-stage canvas{width:100%;height:60%;top:8%}.step-copy{background:linear-gradient(to top,var(--navy) 70%,transparent);padding-top:40px}.step-copy p{min-height:0}.step-specimen{display:none}.proof-grid,.author-grid,.panel,.scale-top{grid-template-columns:1fr}.panel-l{border-right:0;border-bottom:1px solid var(--line-light)}.row{grid-template-columns:1fr;gap:12px}.row .thumb{display:none}.fields{grid-template-columns:1fr}.claim{grid-template-columns:1fr}.claim .art{position:absolute;right:0;top:50%;margin-top:-60px;width:120px;opacity:.25}.claim.in .art{opacity:.3}.species-head{flex-direction:column;align-items:center;gap:6px}.card{flex-basis:78vw}.logos-label{display:none}}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.line>span,.fade,.claim .art,.chart-card,.row .thumb{transform:none!important;opacity:1!important;filter:none!important}}</style>
+</head>
+<body class="locked">
+<div id="intro" aria-hidden="true">
+<canvas id="introCanvas"></canvas>
+<div class="intro-top">
+<a class="logo" href="#top"><svg viewBox="0 0 40 40"><use href="#mark"/></svg>octopuses</a>
+<button class="skip" id="skip">Skip intro</button>
+</div>
+<div class="intro-caption" id="introCaption"></div>
+<div class="timeline"><div class="tl-track" id="tlTrack"></div><div class="tl-dot"></div></div>
+<div class="intro-count"><div class="num" id="introNum">500,000,000</div><div class="sub">years ago</div></div>
+</div>
+<svg width="0" height="0" style="position:absolute">
+<defs>
+<symbol id="mark" viewBox="0 0 40 40">
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+<path d="M20 4c-6.5 0-10.5 4.8-10.5 10.6 0 4.2 2 7 4.4 8.8"/>
+<path d="M20 4c6.5 0 10.5 4.8 10.5 10.6 0 4.2-2 7-4.4 8.8"/>
+<path d="M14 23.4c-3 2.8-7 3.6-9.6 2.4"/>
+<path d="M16.4 24.6c-1.2 4.2-4.4 7.8-8 8.6"/>
+<path d="M19.2 25c-.2 4.6 1.4 8.6 5 10.6"/>
+<path d="M22.6 24.6c1.8 3.6 5.2 6 9 6"/>
+<path d="M26 23.4c3 1.6 6.6 1.6 9.2-.4"/>
+</g>
+<circle cx="16" cy="13" r="1.6" fill="currentColor"/><circle cx="24" cy="13" r="1.6" fill="currentColor"/>
+<path d="M33 4l.9 2.1L36 7l-2.1.9L33 10l-.9-2.1L30 7l2.1-.9z" fill="currentColor"/>
+</symbol>
+</defs>
+</svg>
+<header class="nav" id="nav">
+<div class="nav-bar">
+<button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navPanel"><span class="burger"><i></i><i></i></span>Menu</button>
+<a class="logo" href="#top"><svg viewBox="0 0 40 40"><use href="#mark"/></svg>octopuses</a>
+<a class="btn btn-lime" href="https://www.octopusesbook.com/product-page/octopuses-underwater-wonders">Buy book <span class="arr">↘</span></a>
+</div>
+<div class="nav-panel" id="navPanel">
+<ul>
+<li><a href="#why">Why octopuses</a></li>
+<li><a href="#inside">Inside the book</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#species">Species</a></li>
+<li><a href="#author">Author</a></li>
+<li><a href="#scale">Big &amp; small</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<div class="nav-foot"><a href="mailto:sheree@shereemarris.com">sheree@shereemarris.com</a><button id="replay">↺ Replay intro</button></div>
+</div>
+</header>
+<main>
+<section class="hero dark" id="top">
+<div class="collage" id="collage"></div>
+<div class="hero-content">
+<svg class="hero-mark" viewBox="0 0 40 40" style="color:#fff"><use href="#mark"/></svg>
+<h1><span class="line"><span>An ink&#8209;credible</span></span><span class="line"><span class="hl-lime">world first book.</span></span></h1>
+<p class="fade d3">The world’s first book dedicated to… you guessed it, octopuses. By marine biologist Sheree Marris.</p>
+<div class="ctas fade d4">
+<a class="btn btn-lime magnetic" href="#why">See what’s inside <span class="arr">↘</span></a>
+<a class="btn btn-ghost magnetic" href="https://www.octopusesbook.com/product-page/octopuses-underwater-wonders">Buy the book</a>
+</div>
+</div>
+<div class="hero-fade"></div>
+<div class="scroll-hint">Scroll ↓</div>
+</section>
+<section class="claims" id="why">
+<div class="gridlines"></div>
+<div class="wrap">
+<div class="claims-head reveal">
+<div class="eyebrow">Why octopuses</div>
+<h2 class="h-sec" style="margin-top:8px">Weird, <span class="hl-green">not fiction.</span></h2>
+<span class="underline-bar"></span>
+</div>
+<article class="claim reveal">
+<div>
+<h3><span class="line"><span>Three hearts.</span></span><span class="line"><span class="hl-green">Blue blood.</span></span></h3>
+<div class="src fade d2">Two hearts pump through the gills, one through the body · copper-based haemocyanin</div>
+</div>
+<div class="art" data-octo='{"body":"#3fb7e1","spots":0,"arms":"curl"}'></div>
+</article>
+<article class="claim reveal">
+<div>
+<h3><span class="line"><span>Most of its brain</span></span><span class="line"><span>is in its <span class="hl-green">arms.</span></span></span></h3>
+<div class="src fade d2">Around two-thirds of an octopus’s ~500 million neurons sit in the arms</div>
+</div>
+<div class="art" data-octo='{"body":"#ef8fae","spots":1,"arms":"reach"}'></div>
+</article>
+<article class="claim reveal">
+<div>
+<h3><span class="line"><span>Its mouth is</span></span><span class="line"><span>in its <span class="hl-green">armpit.</span></span></span></h3>
+<div class="src fade d2">A parrot-like beak sits where the eight arms meet · and the gullet runs through the brain</div>
+</div>
+<div class="art" data-octo='{"body":"#e8742c","spots":1,"arms":"wave"}'></div>
+</article>
+<p class="claims-outro fade">Over 120 pages of stunning photography and vivid storytelling reveal how much we have in common with these otherworldly animals.</p>
+</div>
+</section>
+<section class="plate " data-plate>
+<div class="plate-media"><img src="https://static.wixstatic.com/media/256101_af43d1fd2c3a4f1dbb21b5a7bcf99d5f~mv2.png/v1/crop/x_1290,y_125,w_1060,h_1060/fill/w_1060,h_1060,q_85,enc_auto/plate.jpg" alt="Photography" decoding="async"></div>
+<div class="plate-tag"><i></i>Plate 01 · From the book</div>
+<div class="plate-cap"><h2><span class="line"><span>Quick</span></span><span class="line"><span>change <span class="hl-lime">artist.</span></span></span></h2><div class="meta"><b>Photography</b>Colour, pattern and even skin texture, rearranged in an instant to vanish into the reef.</div></div>
+</section>
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+<div class="how-outer" id="inside">
+<section class="how dark">
+<div class="how-intro reveal">
+<div class="eyebrow">Inside the book</div>
+<h2 style="margin-top:14px"><span class="line"><span>From the deep</span></span><span class="line"><span>to your <span class="hl-lime">bookshelf</span></span></span></h2>
+<p class="fade d2">Three acts, one animal. Every page makes the next one weirder.</p>
+</div>
+<div class="how-pin" id="howPin">
+<div class="how-stage">
+<canvas id="howCanvas"></canvas>
+<div class="steps-tabs" id="stepTabs">
+<button data-i="0">01 Diversity</button><button data-i="1">02 Biology</button><button data-i="2">03 Behaviour</button>
+</div>
+<div class="step-copy">
+<h3 id="stepTitle">Diversity</h3>
+<p id="stepText"></p>
+<div class="stats" id="stepStats"></div>
+</div>
+<div class="step-specimen" id="stepSpec"></div>
+</div>
+</div>
+</section>
+</div>
+<section class="duo" id="gallery">
+<figure class="reveal-photo"><img src="https://static.wixstatic.com/media/256101_ca6ec24258ed427793665e6d86247003~mv2.png/v1/crop/x_80,y_125,w_1110,h_1100/fill/w_1110,h_1100,q_85,enc_auto/plate.jpg" alt="Blanket octopus with its cape unfurled" loading="lazy"><span class="num">Plate 02</span><figcaption><h3>Drama<br>queen</h3><p>The blanket octopus unfurls a shimmering cape many times its body size.</p></figcaption></figure>
+<figure class="reveal-photo"><img src="https://static.wixstatic.com/media/256101_d0dd9730a2364d0ab97651bd0856a04c~mv2.png/v1/crop/x_95,y_115,w_1100,h_1080/fill/w_1100,h_1080,q_85,enc_auto/plate.jpg" alt="Argonaut octopus inside its paper-thin shell" loading="lazy"><span class="num">Plate 03</span><figcaption><h3>Gas<br>bag</h3><p>The argonaut, an octopus that builds its own paper-thin shell and fills it with air.</p></figcaption></figure>
+</section>
+<section class="species-pin" id="species">
+<div class="species-stage">
+<div class="species-head reveal">
+<h2><span class="line"><span>Meet the <span class="hl-green">oddballs</span></span></span></h2>
+<small>Scroll ↘</small>
+</div>
+<div class="cards" id="cards"></div>
+<div class="species-progress"><i id="speciesBar"></i></div>
+</div>
+</section>
+<section class="plate plate--top" data-plate>
+<div class="plate-media"><img src="https://static.wixstatic.com/media/256101_297b0d30ae444c8d8b0d92103d2d05bc~mv2.png/v1/crop/x_170,y_110,w_1060,h_1080/fill/w_1060,h_1080,q_85,enc_auto/plate.jpg" alt="Photography" decoding="async"></div>
+<div class="plate-tag"><i></i>Plate 04 · From the book</div>
+<div class="plate-cap"><h2><span class="line"><span>I like</span></span><span class="line"><span>your <span class="hl-lime">style.</span></span></span></h2><div class="meta"><b>Photography</b>A hairy octopus hiding in plain sight on the sand. Spot the eyes.</div></div>
+</section>
+<section class="proof">
+<div class="wrap proof-grid">
+<div class="reveal">
+<div class="eyebrow">The headline fact</div>
+<div class="bignum"><span class="x">×</span><span id="bigNum" data-to="3">0</span></div>
+<h3><span class="line"><span>Hearts in an octopus.</span></span><span class="line"><span>We get <span class="hl-green">one.</span></span></span></h3>
+<p class="fade d2">Two hearts push blood through the gills and a third drives it round the body. When an octopus swims, that third heart stops, which is why most of them would rather crawl.</p>
+<div class="chips fade d3"><span class="chip">Blue, copper-based blood</span><span class="chip">Heart pauses when swimming</span><span class="chip">Prefers to crawl</span></div>
+</div>
+<div class="chart-card" id="chartCard">
+<div class="eyebrow">Inside an octopus · neurons</div>
+<h4>Two-thirds of its brain is in its <span class="hl-lime">arms.</span></h4>
+<div class="legend"><span style="--c:var(--lime)">Arms</span><span style="--c:var(--coral)">Central brain</span><span style="--c:var(--sun)">Optic lobes</span></div>
+<svg viewBox="0 0 400 230" id="donut"></svg>
+<small>Approximate share of ~500 million neurons in a common octopus. Illustrative.</small>
+</div>
+</div>
+</section>
+<section class="inside">
+<div class="wrap">
+<div class="inside-head reveal">
+<div class="eyebrow">Featuring</div>
+<h2><span class="line"><span>The cast of</span></span><span class="line"><span>characters <span class="hl-green">inside</span></span></span></h2>
+</div>
+<div class="rows" id="rows"></div>
+</div>
+</section>
+<section class="scale" id="scale">
+<div class="wrap">
+<div class="reveal">
+<div class="eyebrow">Big &amp; small</div>
+<h2><span class="line"><span>The biggest</span></span><span class="line"><span>spans a car.</span></span><span class="line"><span>The deadliest</span></span><span class="line"><span>fits your <span class="hl-ember">palm.</span></span></span></h2>
+</div>
+<div class="scale-sub">
+<p class="fade reveal">Some 300 octopus species live everywhere from rock pools to the deep sea, and they come in every size.</p>
+<div class="total reveal fade"><small>Biggest arm span</small><b id="spanNum">0.0 m</b></div>
+</div>
+<div class="bars" id="bars">
+<div class="axis"><span>0 m</span><span>1.5 m</span><span>3 m</span><span>4.5 m</span><span><b>6 m</b></span></div>
+</div>
+<div class="scale-note">Approximate maximum arm span. Bars to scale.</div>
+</div>
+</section>
+<section class="band dark">
+<div class="quote">
+<span class="qm">“</span>
+<blockquote id="quote">Octopus Energy is named for the adaptability, intelligence, and incredible agility of these most fascinating creatures. We hope this book promotes our passion for protecting our planet, creating positive change, and proving just how awesome octopuses really are.</blockquote>
+<cite><b>Greg Jackson</b>CEO, Octopus Energy</cite>
+</div>
+<div class="logos-band">
+<div class="logos-label">Project supporters</div>
+<div class="logos-mask"><div class="logos-track" id="logos"></div></div>
+</div>
+</section>
+<section class="author" id="author">
+<div class="wrap author-grid">
+<div class="portrait reveal" id="portrait">
+<img src="https://static.wixstatic.com/media/256101_cb92273a5b2b4e88a43c8ef26e064bb1~mv2.jpg/v1/fill/w_800,h_1000,al_c,q_85,enc_auto/sheree.jpg" alt="Sheree Marris, marine biologist and author" loading="lazy">
+<span class="tag">Chief Mermaid</span>
+</div>
+<div class="reveal">
+<div class="eyebrow">The author</div>
+<h2><span class="line"><span>Sheree</span></span><span class="line"><span class="hl-green">Marris</span></span></h2>
+<p class="fade d1">If Sheree had her choice, she would have gills instead of lungs, a breath-hold to rival the sperm whale and a sparkly green mermaid-esque tail. Since she doesn’t, she spends most of her time blowing bubbles and developing marine projects that bridge the gap between science and the public.</p>
+<p class="fade d2">An award-winning author of <i>Melbourne Down Under</i> and <i>KamaSEAtra – Secrets of Sex in the Sea</i>, she’s a TV and radio commentator and a regular contributor to Ocean Geographic, Australian Geographic and Club Marine.</p>
+<div class="awards fade d3">
+<div><b>Centenary</b><span>Medal for conservation</span></div>
+<div><b>JCU</b><span>Adjunct, James Cook University</span></div>
+<div><b>Young Aus.</b><span>of the Year awards</span></div>
+</div>
+<a class="btn btn-navy magnetic fade d4" style="margin-top:28px" href="https://www.octopusesbook.com/author">Find out more <span class="arr">↘</span></a>
+</div>
+</div>
+</section>
+<section class="plate plate--cta" data-plate>
+<div class="plate-media"><img src="https://static.wixstatic.com/media/f931c5_5522c15859b14674b2b3194a9ef0d7be~mv2.jpg/v1/fill/w_1300,h_900,q_85,enc_auto/red.jpg" alt="A red octopus walking across dark sand" decoding="async"></div>
+<div class="plate-tag"><i></i>Plate 05 · From the book</div>
+<div class="plate-cap"><div><div class="eyebrow" style="color:#fff;margin-bottom:14px">120+ pages of photography</div><h2><span class="line"><span>See them all</span></span><span class="line"><span>in <span class="hl-lime">full colour.</span></span></span></h2>
+<a class="btn btn-lime magnetic" style="margin-top:28px" href="https://www.octopusesbook.com/product-page/octopuses-underwater-wonders">Buy the book <span class="arr">↘</span></a></div></div>
+</section>
+<section class="finale dark" id="contact">
+<div class="drifters" id="drifters"></div>
+<div class="wrap">
+<div class="panel reveal fade">
+<div class="panel-l">
+<div>
+<div class="eyebrow">Get in touch</div>
+<h2>Talk to the <span class="hl-lime">Chief Mermaid.</span></h2>
+<p>Media, bookshops, schools or just octopus fans: tell us what you’re after.</p>
+</div>
+<div>
+<div class="kv"><small>Email</small><div class="copy-row"><a href="mailto:sheree@shereemarris.com">sheree@shereemarris.com</a><button class="copy-btn" id="copyBtn">Copy</button></div></div>
+<div class="kv"><small>Phone</small><a href="tel:+61417346963">+61 417 346 963</a></div>
+</div>
+</div>
+<form class="panel-r" id="form">
+<div class="eyebrow">I am a</div>
+<div class="seg" id="seg"><button type="button" class="on">Reader</button><button type="button">Media</button><button type="button">Bookshop</button><button type="button">School</button></div>
+<div class="fields">
+<div class="field"><label for="f-name">Name</label><input id="f-name" placeholder="Your name" required></div>
+<div class="field"><label for="f-email">Email</label><input id="f-email" type="email" placeholder="you@email.com" required></div>
+<div class="field full"><label for="f-org">Organisation <i>optional</i></label><input id="f-org" placeholder="Publication, shop or school"></div>
+<div class="field full"><label for="f-msg">Message</label><textarea id="f-msg" placeholder="What would you like to know about octopuses?"></textarea></div>
+</div>
+<div class="form-foot"><button class="btn btn-lime magnetic" type="submit" id="sendBtn">Send message <span class="arr">↘</span></button><span>We only use your details to reply.</span></div>
+</form>
+</div>
+</div>
+<footer>
+<div class="wrap">
+<div class="foot-1">
+<div class="tagline"><svg viewBox="0 0 40 40" style="color:var(--lime)"><use href="#mark"/></svg>Eight arms, three hearts, one world-first book.</div>
+<nav><a href="#why">Why octopuses</a><a href="#inside">Inside</a><a href="#species">Species</a><a href="#author">Author</a><a href="#contact">Contact</a></nav>
+</div>
+<div class="foot-2"><span>© 2026 Octopuses – Underwater Wonders · Sheree Marris</span><span>by someone who wishes they were an octopus</span></div>
+</div>
+</footer>
+</section>
+</main>
+<div class="lightbox" id="lightbox"><img alt=""><span></span></div>
+<script>
+(() => {
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const easeOut = t => 1 - Math.pow(1 - t, 3);
+const easeInOut = t => t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3) / 2;
+const fmt = n => Math.round(n).toLocaleString('en-US');
+const IMG = {"256101_f985e946caaa4184839868c25d71aec4": "https://static.wixstatic.com/media/256101_f985e946caaa4184839868c25d71aec4~mv2.png/v1/fit/w_640,h_360,q_85,enc_auto/256101_f985e946caaa4184839868c25d71aec4.jpg", "256101_af43d1fd2c3a4f1dbb21b5a7bcf99d5f": "https://static.wixstatic.com/media/256101_af43d1fd2c3a4f1dbb21b5a7bcf99d5f~mv2.png/v1/fit/w_640,h_360,q_85,enc_auto/256101_af43d1fd2c3a4f1dbb21b5a7bcf99d5f.jpg", "256101_4b117b0b457f43f5aa707885073b49cd": "https://static.wixstatic.com/media/256101_4b117b0b457f43f5aa707885073b49cd~mv2.png/v1/fit/w_640,h_360,q_85,enc_auto/256101_4b117b0b457f43f5aa707885073b49cd.jpg", "256101_297b0d30ae444c8d8b0d92103d2d05bc": "https://static.wixstatic.com/media/256101_297b0d30ae444c8d8b0d92103d2d05bc~mv2.png/v1/fit/w_640,h_360,q_85,enc_auto/256101_297b0d30ae444c8d8b0d92103d2d05bc.jpg", "256101_f7affc3930fd4158b4b10bd5f3ac34d8": "https://static.wixstatic.com/media/256101_f7affc3930fd4158b4b10bd5f3ac34d8~mv2.png/v1/fit/w_640,h_360,q_85,enc_auto/256101_f7affc3930fd4158b4b10bd5f3ac34d8.jpg", "256101_22f48bd8740c49d09ed80416bc782c9b": "https://static.wixstatic.com/media/256101_22f48bd8740c49d09ed80416bc782c9b~mv2.png/v1/fit/w_640,h_360,q_85,enc_auto/256101_22f48bd8740c49d09ed80416bc782c9b.jpg", "256101_ca6ec24258ed427793665e6d86247003": "https://static.wixstatic.com/media/256101_ca6ec24258ed427793665e6d86247003~mv2.png/v1/fit/w_640,h_360,q_85,enc_auto/256101_ca6ec24258ed427793665e6d86247003.jpg", "256101_d0dd9730a2364d0ab97651bd0856a04c": "https://static.wixstatic.com/media/256101_d0dd9730a2364d0ab97651bd0856a04c~mv2.png/v1/fit/w_640,h_360,q_85,enc_auto/256101_d0dd9730a2364d0ab97651bd0856a04c.jpg"};
+function octoSVG(o = {}) {
+const body = o.body || '#1b3a8c', dark = o.dark || shade(body, -.35), light = o.light || shade(body, .35);
+const seed = o.seed || 1; let s = seed;
+const rnd = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+const W = 300, H = 300, cx = 150;
+let arms = '';
+const n = 8;
+for (let i = 0; i < n; i++) {
+const t = i / (n - 1);
+const baseX = cx - 46 + t * 92, baseY = 150 + Math.sin(t * Math.PI) * 8;
+const spread = (t - .5) * 2;
+let ex, ey, c1x, c1y, c2x, c2y;
+if (o.arms === 'reach') { ex = cx + spread * 140; ey = 250 + rnd()*30; c1x = baseX + spread*30; c1y = 210; c2x = ex - spread*40; c2y = ey - 70; }
+else if (o.arms === 'wave') { ex = cx + spread * 120 + (rnd()-.5)*30; ey = 270; c1x = baseX + spread*80; c1y = 200; c2x = ex - spread*90; c2y = 230 + rnd()*30; }
+else if (o.arms === 'tuck') { ex = cx + spread * 60; ey = 225; c1x = baseX + spread*20; c1y = 205; c2x = ex + spread*20; c2y = 215; }
+else { ex = cx + spread * 125; ey = 230 + rnd()*40; c1x = baseX + spread*15; c1y = 230; c2x = ex + spread*35; c2y = ey + 30; }
+const w = o.web ? 13 : 10;
+arms += `<path d="M${baseX} ${baseY} C${c1x} ${c1y} ${c2x} ${c2y} ${ex} ${ey}" stroke="${i%2?body:dark}" stroke-width="${w}" fill="none" stroke-linecap="round"/>`;
+if (o.arms === 'curl' || !o.arms) arms += `<circle cx="${ex}" cy="${ey}" r="5" fill="none" stroke="${i%2?body:dark}" stroke-width="5"/>`;
+for (let k = 1; k < 5; k++) {
+const tt = k / 5, mt = 1 - tt;
+const px = mt*mt*mt*baseX + 3*mt*mt*tt*c1x + 3*mt*tt*tt*c2x + tt*tt*tt*ex;
+const py = mt*mt*mt*baseY + 3*mt*mt*tt*c1y + 3*mt*tt*tt*c2y + tt*tt*tt*ey;
+arms += `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${(2.6 - tt*1.4).toFixed(1)}" fill="${light}" opacity=".85"/>`;
+}
+}
+let extra = '';
+if (o.web) extra += `<path d="M${cx-60} 160 Q${cx} 260 ${cx+60} 160 Z" fill="${body}" opacity=".55"/>`;
+if (o.cape) extra += `<path d="M${cx-30} 160 C${cx-120} 210 ${cx-90} 290 ${cx-10} 285 L${cx+10} 285 C${cx+90} 290 ${cx+120} 210 ${cx+30} 160 Z" fill="${o.cape}" opacity=".75"/>`;
+if (o.ears) extra += `<ellipse cx="${cx-62}" cy="80" rx="26" ry="14" transform="rotate(-30 ${cx-62} 80)" fill="${dark}"/><ellipse cx="${cx+62}" cy="80" rx="26" ry="14" transform="rotate(30 ${cx+62} 80)" fill="${dark}"/>`;
+let mantle = `<path d="M${cx} 20 C${cx+70} 20 ${cx+68} 110 ${cx+52} 150 C${cx+30} 172 ${cx-30} 172 ${cx-52} 150 C${cx-68} 110 ${cx-70} 20 ${cx} 20Z" fill="${body}"/>`;
+mantle += `<path d="M${cx-34} 40 C${cx-20} 26 ${cx+6} 24 ${cx+10} 30" stroke="${light}" stroke-width="6" fill="none" stroke-linecap="round" opacity=".6"/>`;
+let marks = '';
+if (o.spots) for (let i = 0; i < 14; i++) marks += `<circle cx="${cx-44 + rnd()*88}" cy="${40 + rnd()*100}" r="${2 + rnd()*4}" fill="${dark}" opacity=".5"/>`;
+if (o.rings) for (let i = 0; i < 12; i++) { const x = cx-44 + rnd()*88, y = 40 + rnd()*104; marks += `<circle cx="${x}" cy="${y}" r="${5 + rnd()*3}" fill="none" stroke="${o.rings}" stroke-width="2.6"/><circle cx="${x}" cy="${y}" r="2" fill="#111" opacity=".5"/>`; }
+if (o.stripes) for (let i = 0; i < 6; i++) marks += `<path d="M${cx-56} ${44 + i*20} Q${cx} ${56 + i*20} ${cx+56} ${44 + i*20}" stroke="${o.stripes}" stroke-width="6" fill="none" opacity=".9"/>`;
+const eyes = `<g><ellipse cx="${cx-24}" cy="128" rx="11" ry="12" fill="#fff"/><ellipse cx="${cx+24}" cy="128" rx="11" ry="12" fill="#fff"/><rect x="${cx-31}" y="126" width="14" height="5" rx="2.5" fill="#111"/><rect x="${cx+17}" y="126" width="14" height="5" rx="2.5" fill="#111"/></g>`;
+const shell = o.shell ? `<path d="M${cx-110} 290 A90 70 0 0 1 ${cx+110} 290 Z" fill="#8a5a3c"/><path d="M${cx-100} 290 A80 60 0 0 1 ${cx+100} 290" stroke="#c7976a" stroke-width="4" fill="none"/>` : '';
+return `<svg viewBox="0 0 ${W} ${H + (o.shell?0:10)}" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${extra}${arms}${mantle}${marks}${eyes}${shell}</svg>`;
+}
+function shade(hex, amt) {
+const n = parseInt(hex.slice(1), 16); let r = n >> 16, g = n >> 8 & 255, b = n & 255;
+const f = v => Math.round(amt < 0 ? v * (1 + amt) : v + (255 - v) * amt);
+return '#' + [f(r), f(g), f(b)].map(v => v.toString(16).padStart(2, '0')).join('');
+}
+$$('[data-octo]').forEach((el, i) => { const o = JSON.parse(el.dataset.octo); o.seed = i + 3; el.innerHTML = octoSVG(o); });
+function sampleShape(draw, count, w = 600, h = 400) {
+const c = document.createElement('canvas'); c.width = w; c.height = h;
+const g = c.getContext('2d'); g.fillStyle = '#000'; g.strokeStyle = '#000'; g.lineCap = 'round'; g.lineJoin = 'round';
+draw(g, w, h);
+const d = g.getImageData(0, 0, w, h).data, pts = [];
+for (let y = 0; y < h; y += 3) for (let x = 0; x < w; x += 3) if (d[(y * w + x) * 4 + 3] > 128) pts.push([x / w - .5, y / h - .5]);
+const out = [];
+for (let i = 0; i < count; i++) { const p = pts[(Math.random() * pts.length) | 0] || [0, 0]; out.push([p[0] + (Math.random() - .5) * .006, p[1] + (Math.random() - .5) * .006]); }
+return out;
+}
+const SHAPES = {
+cloud: (g, w, h) => { for (let i = 0; i < 60; i++) { g.beginPath(); g.arc(w/2 + (Math.random()-.5)*w*.7, h/2 + (Math.random()-.5)*h*.5, 10 + Math.random()*30, 0, 7); g.fill(); } },
+nautilus: (g, w, h) => { g.lineWidth = 22; g.beginPath(); for (let a = 0; a < Math.PI * 5.2; a += .05) { const r = 6 * Math.exp(.19 * a); const x = w/2 + Math.cos(a) * r, y = h/2 + Math.sin(a) * r * .95; a ? g.lineTo(x, y) : g.moveTo(x, y); } g.stroke(); g.lineWidth = 6; for (let i = 0; i < 9; i++) { g.beginPath(); g.moveTo(w/2 - 150 - i*3, h/2 + 20); g.quadraticCurveTo(w/2 - 200, h/2 + 40 + i*8, w/2 - 240 + i*6, h/2 + 90 + i*6); g.stroke(); } },
+squid: (g, w, h) => { g.beginPath(); g.moveTo(w*.15, h/2); g.quadraticCurveTo(w*.35, h*.25, w*.6, h*.38); g.lineTo(w*.6, h*.62); g.quadraticCurveTo(w*.35, h*.75, w*.15, h/2); g.fill(); g.beginPath(); g.moveTo(w*.08, h*.5); g.lineTo(w*.2, h*.36); g.lineTo(w*.2, h*.64); g.fill(); g.lineWidth = 8; for (let i = 0; i < 8; i++) { g.beginPath(); g.moveTo(w*.6, h*.4 + i*h*.03); g.bezierCurveTo(w*.72, h*.38 + i*h*.035, w*.8, h*.3 + i*h*.06, w*.92, h*.28 + i*h*.064); g.stroke(); } },
+octopus: (g, w, h) => { g.beginPath(); g.ellipse(w/2, h*.3, w*.13, h*.22, 0, 0, 7); g.fill(); g.lineWidth = 16; for (let i = 0; i < 8; i++) { const t = i / 7 - .5; g.beginPath(); g.moveTo(w/2 + t*w*.18, h*.46); g.bezierCurveTo(w/2 + t*w*.3, h*.7, w/2 + t*w*.75, h*.62, w/2 + t*w*.82, h*.86 - Math.abs(t)*h*.2); g.stroke(); g.lineWidth = 16 - Math.abs(t) * 6; } },
+hearts: (g, w, h) => { const heart = (x, y, s) => { g.beginPath(); g.moveTo(x, y + s*.3); g.bezierCurveTo(x, y, x - s*.5, y, x - s*.5, y + s*.3); g.bezierCurveTo(x - s*.5, y + s*.6, x, y + s*.8, x, y + s); g.bezierCurveTo(x, y + s*.8, x + s*.5, y + s*.6, x + s*.5, y + s*.3); g.bezierCurveTo(x + s*.5, y, x, y, x, y + s*.3); g.fill(); }; heart(w*.27, h*.25, 130); heart(w*.5, h*.12, 170); heart(w*.73, h*.25, 130); },
+eye: (g, w, h) => { g.beginPath(); g.ellipse(w/2, h/2, w*.36, h*.3, 0, 0, 7); g.lineWidth = 18; g.stroke(); g.beginPath(); g.roundRect ? g.roundRect(w/2 - 90, h/2 - 22, 180, 44, 22) : g.rect(w/2 - 90, h/2 - 22, 180, 44); g.fill(); for (let i = 0; i < 40; i++) { g.beginPath(); g.arc(w/2 + (Math.random()-.5)*w*.55, h/2 + (Math.random()-.5)*h*.42, 3, 0, 7); g.fill(); } },
+shell: (g, w, h) => { g.beginPath(); g.ellipse(w/2, h*.62, w*.32, h*.26, 0, Math.PI, 0); g.closePath(); g.fill(); g.beginPath(); g.ellipse(w/2, h*.48, w*.08, h*.13, 0, 0, 7); g.fill(); g.lineWidth = 12; for (let i = 0; i < 6; i++) { const t = i / 5 - .5; g.beginPath(); g.moveTo(w/2 + t*w*.1, h*.6); g.quadraticCurveTo(w/2 + t*w*.4, h*.75, w/2 + t*w*.62, h*.92); g.stroke(); } },
+book: (g, w, h) => { g.beginPath(); g.moveTo(w*.18, h*.2); g.quadraticCurveTo(w*.34, h*.12, w*.5, h*.22); g.quadraticCurveTo(w*.66, h*.12, w*.82, h*.2); g.lineTo(w*.82, h*.82); g.quadraticCurveTo(w*.66, h*.74, w*.5, h*.84); g.quadraticCurveTo(w*.34, h*.74, w*.18, h*.82); g.closePath(); g.fill(); }
+};
+const shapeCache = {};
+const getShape = (k, n) => shapeCache[k + n] || (shapeCache[k + n] = sampleShape(SHAPES[k], n));
+class Swarm {
+constructor(canvas, n) {
+this.c = canvas; this.g = canvas.getContext('2d'); this.n = n;
+this.p = Array.from({ length: n }, () => ({ x: Math.random() - .5, y: Math.random() - .5, tx: 0, ty: 0, a: Math.random() * 6.28, hot: Math.random() < .14 }));
+this.scale = 1; this.ox = .5; this.oy = .5; this.alpha = 1; this.run = true;
+this.resize(); addEventListener('resize', () => this.resize());
+this.loop = this.loop.bind(this); this.looping = false; this.start();
+}
+start() { this.run = true; if (!this.looping) { this.looping = true; requestAnimationFrame(this.loop); } }
+resize() { const r = this.c.getBoundingClientRect(), d = Math.min(devicePixelRatio, 2); this.c.width = r.width * d; this.c.height = r.height * d; this.w = this.c.width; this.h = this.c.height; this.d = d; }
+morph(key, opts = {}) { const pts = getShape(key, this.n); this.p.forEach((q, i) => { q.tx = pts[i][0]; q.ty = pts[i][1]; }); Object.assign(this, opts); }
+loop(t) {
+if (!this.run) { this.looping = false; return; }
+const { g, w, h } = this; g.clearRect(0, 0, w, h);
+const S = Math.min(w, h * 1.5) * this.scale * .9;
+for (const q of this.p) {
+q.x += (q.tx - q.x) * .055; q.y += (q.ty - q.y) * .055;
+q.a += .02;
+const jx = Math.cos(q.a) * .0025, jy = Math.sin(q.a * 1.3) * .0025;
+const X = w * this.ox + (q.x + jx) * S, Y = h * this.oy + (q.y + jy) * S * .67;
+g.fillStyle = q.hot ? `rgba(93,203,236,${.9 * this.alpha})` : `rgba(251,214,198,${.75 * this.alpha})`;
+g.fillRect(X, Y, 1.6 * this.d, 1.6 * this.d);
+}
+requestAnimationFrame(this.loop);
+}
+}
+const intro = $('#intro');
+const EVENTS = [
+{ y: 500e6, label: 'First cephalopods', shape: 'cloud', cap: 'Life fills the sea.' },
+{ y: 400e6, label: 'Coiled shells', shape: 'nautilus', cap: 'Shells spiral up.' },
+{ y: 300e6, label: 'Shell-less ancestors', shape: 'squid', cap: 'The shell gets dropped.' },
+{ y: 66e6, label: 'Asteroid', shape: 'cloud', cap: 'The dinosaurs go. Octopuses stay.' },
+{ y: 0, label: 'Today', shape: 'octopus', cap: 'Eight arms. Three hearts.' }
+];
+let introSwarm, introRaf, introDone = false;
+function buildTimeline() {
+const tr = $('#tlTrack'); tr.innerHTML = '';
+for (let i = 0; i <= 100; i++) { const d = document.createElement('i'); d.className = 'tl-tick'; d.style.left = i + '%'; tr.appendChild(d); }
+EVENTS.forEach((e, k) => {
+const pos = (1 - e.y / 500e6) * 70 + 12.5;
+const m = document.createElement('i'); m.className = 'tl-major'; m.style.left = pos + '%'; tr.appendChild(m);
+const l = document.createElement('div'); l.className = 'tl-label'; l.style.left = pos + '%';
+l.innerHTML = `<b>${e.y ? (e.y / 1e6) + 'M' : 'Now'}</b>${e.label}`; tr.appendChild(l); e.el = l; e.pos = pos;
+});
+}
+function playIntro() {
+introDone = false; document.body.classList.add('locked'); intro.classList.remove('gone');
+buildTimeline();
+if (!introSwarm) introSwarm = new Swarm($('#introCanvas'), innerWidth < 700 ? 1400 : 2600);
+introSwarm.oy = .32; introSwarm.scale = innerWidth < 700 ? 1.05 : .55; introSwarm.alpha = 1; introSwarm.resize(); introSwarm.start();
+const DUR = reduce ? 10 : 7600, t0 = performance.now(); let last = -1;
+const cap = $('#introCaption'), num = $('#introNum'), tr = $('#tlTrack');
+cancelAnimationFrame(introRaf);
+const tick = now => {
+const p = clamp((now - t0) / DUR), e = easeInOut(p);
+const years = 500e6 * (1 - e);
+num.textContent = fmt(years);
+const pos = (1 - years / 500e6) * 70 + 12.5;
+tr.style.transform = `translateX(calc(50vw - ${pos}% ))`;
+let idx = 0; EVENTS.forEach((ev, i) => { if (years <= ev.y + 1) idx = i; });
+if (idx !== last) {
+last = idx; introSwarm.morph(EVENTS[idx].shape);
+cap.classList.remove('on'); setTimeout(() => { cap.textContent = EVENTS[idx].cap; cap.classList.add('on'); }, 250);
+EVENTS.forEach((ev, i) => ev.el.classList.toggle('on', i === idx));
+}
+if (p < 1) introRaf = requestAnimationFrame(tick); else setTimeout(endIntro, 1100);
+};
+introRaf = requestAnimationFrame(tick);
+}
+function endIntro() {
+if (introDone) return; introDone = true; cancelAnimationFrame(introRaf);
+intro.classList.add('gone'); document.body.classList.remove('locked');
+setTimeout(() => { introSwarm && (introSwarm.run = false); }, 1000);
+$('.hero').classList.add('in'); $$('.hero .line, .hero .fade').forEach(el => el.classList.add('in'));
+}
+$('#skip').onclick = endIntro;
+$('#replay').onclick = () => { closeMenu(); scrollTo(0, 0); setTimeout(playIntro, 50); };
+const nav = $('#nav'), menuBtn = $('#menuBtn');
+function closeMenu() { nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); }
+menuBtn.onclick = () => { const o = nav.classList.toggle('open'); menuBtn.setAttribute('aria-expanded', o); };
+$$('.nav-panel a').forEach(a => a.addEventListener('click', closeMenu));
+let lastY = 0;
+addEventListener('scroll', () => { const y = scrollY; if (!nav.classList.contains('open')) nav.classList.toggle('hide', y > lastY && y > 200); lastY = y; }, { passive: true });
+const PAGES = ['256101_22f48bd8740c49d09ed80416bc782c9b','256101_4b117b0b457f43f5aa707885073b49cd','256101_f7affc3930fd4158b4b10bd5f3ac34d8','256101_ca6ec24258ed427793665e6d86247003','256101_d0dd9730a2364d0ab97651bd0856a04c','256101_f985e946caaa4184839868c25d71aec4','256101_af43d1fd2c3a4f1dbb21b5a7bcf99d5f','256101_297b0d30ae444c8d8b0d92103d2d05bc'];
+const pageURL = id => IMG[id];
+const kelp = (c1, c2) => `<svg viewBox="0 0 120 220"><path d="M60 220 C50 160 80 120 55 60 C45 35 60 15 70 0" stroke="${c1}" stroke-width="6" fill="none"/>${[30,60,90,120,150,180].map((y,i)=>`<path d="M${58 + (i%2?6:-4)} ${y} q${i%2?40:-40} -10 ${i%2?55:-55} -40 q${i%2?-30:30} 20 ${i%2?-55:55} 40z" fill="${i%2?c1:c2}"/>`).join('')}</svg>`;
+const coral = c => `<svg viewBox="0 0 160 160"><g stroke="${c}" stroke-width="10" stroke-linecap="round" fill="none"><path d="M80 160 V90 M80 110 L45 70 V40 M45 70 L20 55 M80 100 L115 60 V25 M115 60 L140 48 M80 130 L130 105"/></g>${[[45,38],[20,52],[115,22],[140,45],[130,103]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="9" fill="${c}"/>`).join('')}</svg>`;
+const COLLAGE = [
+['page', 3, 8, 15, .6, -6, 0], ['page', 80, 6, 16, .8, 5, 1], ['page', -2, 62, 17, 1, 4, 2], ['page', 78, 66, 18, .7, -5, 3],
+['page', 20, 80, 12, .4, 7, 4], ['page', 62, 82, 12, .5, -8, 5], ['page', 14, 30, 10, .3, 3, 6], ['page', 86, 36, 11, .35, -3, 7],
+['octo', 66, 18, 11, 1.2, 8, { body: '#ef8fae', spots: 1, arms: 'reach' }], ['octo', 22, 12, 8, .9, -10, { body: '#f0b04a', rings: '#1b3a8c', arms: 'curl' }],
+['octo', 4, 40, 9, 1.1, 12, { body: '#e8742c', spots: 1, arms: 'wave' }], ['octo', 88, 50, 8, .9, -6, { body: '#5dcbec', ears: 1, arms: 'tuck' }],
+['kelp', 30, 62, 7, 1.4, -20, ['#b31e8d', '#014255']], ['kelp', 64, 58, 7, 1.3, 25, ['#f0b04a', '#e8742c']], ['kelp', 92, 20, 6, 1.2, -15, ['#b31e8d', '#3fb7e1']], ['kelp', -1, 20, 6, 1.2, 15, ['#3fb7e1', '#b31e8d']],
+['coral', 40, 86, 7, .9, 0, '#ef8fae'], ['coral', 50, 4, 5, .5, 180, '#e8742c']
+];
+function buildCollage() {
+const host = $('#collage'), mobile = innerWidth < 700;
+host.innerHTML = '';
+COLLAGE.forEach(([type, l, t, w, depth, rot, data], i) => {
+if (mobile && i % 2) return;
+const el = document.createElement('div'); el.className = 'c-item'; el.dataset.depth = depth;
+el.style.cssText = `left:${l}%;top:${t}%;width:${w * (mobile ? 1.8 : 1)}vw;transition-delay:${.2 + i * .05}s`;
+let inner;
+if (type === 'page') inner = `<div class="c-page" style="aspect-ratio:16/9"><img src="${pageURL(PAGES[data])}" alt="" loading="eager"></div>`;
+else if (type === 'octo') { data.seed = i * 7; inner = octoSVG(data); }
+else if (type === 'kelp') inner = kelp(...data);
+else inner = coral(data);
+el.innerHTML = `<div class="float" style="--dur:${6 + (i % 5)}s;--r0:${rot - 2}deg;--r1:${rot + 2}deg;animation-delay:-${i}s">${inner}</div>`;
+host.appendChild(el);
+});
+}
+buildCollage();
+let mx = 0, my = 0, cmx = 0, cmy = 0;
+addEventListener('pointermove', e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; });
+let _ci = null; const collageItems = () => _ci && _ci.length ? _ci : (_ci = $$('.c-item'));
+(function para() {
+cmx = lerp(cmx, mx, .06); cmy = lerp(cmy, my, .06);
+if (scrollY < innerHeight * 1.2) {
+const sy = scrollY;
+collageItems().forEach(el => { const d = +el.dataset.depth; el.style.transform = `translate3d(${-cmx * 40 * d}px, ${-cmy * 30 * d - sy * .25 * d}px, 0)`; });
+}
+requestAnimationFrame(para);
+})();
+if (!reduce) $$('.magnetic').forEach(b => {
+b.addEventListener('pointermove', e => { const r = b.getBoundingClientRect(); b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .18}px, ${(e.clientY - r.top - r.height / 2) * .3}px)`; });
+b.addEventListener('pointerleave', () => b.style.transform = '');
+});
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); $$('.line,.fade', e.target).forEach(x => x.classList.add('in')); io.unobserve(e.target); } }), { threshold: .18, rootMargin: '0px 0px -6% 0px' });
+const observeAll = () => $$('.reveal, .claim, .fade:not(.hero .fade), .row, #chartCard, #portrait, .underline-bar').forEach(el => io.observe(el));
+const MQ = ['120+ pages', '300+ species', '8 arms', '3 hearts', '9 brains', '1 world first'];
+const mq = $('#marquee');
+const mqHTML = MQ.map(t => `<span class="marquee-item">${t}<span class="sep">↘</span></span>`).join('');
+mq.innerHTML = mqHTML + mqHTML + mqHTML;
+let mqX = 0, vel = 0, prevY = scrollY;
+(function mqLoop() {
+const dy = scrollY - prevY; prevY = scrollY; vel = lerp(vel, dy, .1);
+mqX -= (reduce ? 0 : .6) + Math.abs(vel) * .35;
+const third = mq.scrollWidth / 3; if (-mqX > third) mqX += third;
+mq.style.transform = `translate3d(${mqX}px,0,0)`;
+requestAnimationFrame(mqLoop);
+})();
+const GLYPHS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+function scramble(el, text, dur = 700) {
+const from = el.textContent, len = Math.max(from.length, text.length), t0 = performance.now();
+cancelAnimationFrame(el._sr);
+const step = now => {
+const p = clamp((now - t0) / dur); let out = '';
+for (let i = 0; i < len; i++) { const th = i / len; out += p > th + .25 ? (text[i] || '') : (p > th ? GLYPHS[(Math.random() * GLYPHS.length) | 0] : (from[i] || '')); }
+el.textContent = out; if (p < 1) el._sr = requestAnimationFrame(step); else el.textContent = text;
+};
+el._sr = requestAnimationFrame(step);
+}
+function countTo(el, to, dur = 1400, suffix = '', dec = 0) {
+const t0 = performance.now();
+const step = now => { const p = easeOut(clamp((now - t0) / dur)); el.textContent = (to * p).toFixed(dec) + suffix; if (p < 1) requestAnimationFrame(step); };
+requestAnimationFrame(step);
+}
+const STEPS = [
+{ t: 'Diversity', shape: 'octopus', text: 'Around 300 species, from rock-pool regulars to deep-sea ghosts. The book dives into the breathtaking range of the planet’s most extraordinary animals.', stats: [['300+', 'species'], ['120+', 'pages']], spec: ['Octopus vulgaris', 'common octopus'] },
+{ t: 'Biology', shape: 'hearts', text: 'Do they really eat through their brain? Why are their mouths in their armpits? The downright bizarre biology, answered with stunning photography.', stats: [['3', 'hearts'], ['9', 'brains'], ['~500M', 'neurons'], ['8', 'arms']], spec: ['Enteroctopus dofleini', 'giant Pacific octopus'] },
+{ t: 'Behaviour', shape: 'shell', text: 'Contortionists, cannibals, illusionists and even jelly wrestlers. Their colour-changing tricks make the chameleon look like a schlep.', stats: [['<1s', 'to change colour'], ['1', 'world-first book']], spec: ['Amphioctopus marginatus', 'coconut octopus'] }
+];
+const howSwarm = new Swarm($('#howCanvas'), innerWidth < 700 ? 1300 : 2400);
+howSwarm.ox = .55; howSwarm.oy = .48; howSwarm.scale = .78;
+if (innerWidth < 900) { howSwarm.ox = .5; howSwarm.oy = .42; howSwarm.scale = 1.15; }
+let curStep = -1;
+function setStep(i) {
+if (i === curStep) return; curStep = i; const s = STEPS[i];
+howSwarm.morph(s.shape);
+scramble($('#stepTitle'), s.t.toUpperCase());
+const p = $('#stepText'); p.style.opacity = 0; setTimeout(() => { p.textContent = s.text; p.style.transition = 'opacity .6s'; p.style.opacity = 1; }, 200);
+$('#stepStats').innerHTML = s.stats.map(([b, l]) => `<div class="stat"><b data-v="${b}">${b}</b><span>${l}</span></div>`).join('');
+$$('#stepStats b').forEach(b => { const m = b.dataset.v.match(/^([^\d]*)(\d+)(.*)$/); if (m) { const to = +m[2]; const t0 = performance.now(); const st = now => { const q = easeOut(clamp((now - t0) / 900)); b.textContent = m[1] + Math.round(to * q) + m[3]; if (q < 1) requestAnimationFrame(st); }; requestAnimationFrame(st); } });
+$('#stepSpec').innerHTML = `<i>${s.spec[0]}</i>${s.spec[1]}`;
+$$('#stepTabs button').forEach((b, k) => b.classList.toggle('on', k === i));
+}
+$$('#stepTabs button').forEach(b => b.onclick = () => { const pin = $('#howPin'); const top = pin.getBoundingClientRect().top + scrollY; const span = pin.offsetHeight - innerHeight; scrollTo({ top: top + span * (+b.dataset.i + .5) / 3, behavior: 'smooth' }); });
+setStep(0);
+const SPECIES = [
+{ n: 'Common octopus', sp: 'Octopus vulgaris', pow: 'Problem solving', dep: '0–200 m', c: 'var(--coral)', txt: 'Opens jars, escapes tanks and learns by watching. The classic clever octopus.', o: { body: '#c98a6a', spots: 1, arms: 'curl' } },
+{ n: 'Mimic', sp: 'Thaumoctopus mimicus', pow: 'Impersonation', dep: 'Shallow sand', c: 'var(--sky)', txt: 'Plays lionfish, sea snake or flatfish depending on who’s watching.', o: { body: '#f4e7d3', stripes: '#5a3a28', arms: 'reach' } },
+{ n: 'Blue-ringed', sp: 'Hapalochlaena spp.', pow: 'Venom', dep: 'Reefs & pools', c: 'var(--lime)', txt: 'Small enough to fit in a palm, carrying tetrodotoxin. Look, never touch.', o: { body: '#f2c14e', rings: '#1e6fe0', arms: 'tuck' } },
+{ n: 'Giant Pacific', sp: 'Enteroctopus dofleini', pow: 'Sheer size', dep: '0–2,000 m', c: 'var(--sun)', txt: 'The heavyweight. Arms spanning around six metres and roughly 2,000 suckers.', o: { body: '#b5432f', spots: 1, arms: 'wave' } },
+{ n: 'Dumbo', sp: 'Grimpoteuthis spp.', pow: 'Deep living', dep: 'to ~7,000 m', c: 'var(--green)', txt: 'Flaps ear-like fins to hover in the deep sea, deeper than any other octopus.', o: { body: '#ef8fae', ears: 1, web: 1, arms: 'tuck' } },
+{ n: 'Coconut', sp: 'Amphioctopus marginatus', pow: 'Tool use', dep: 'Sandy seabed', c: 'var(--ember)', txt: 'Carries coconut shells across the seabed, then hides inside them.', o: { body: '#7a5236', spots: 1, arms: 'curl', shell: 1 } },
+{ n: 'Blanket', sp: 'Tremoctopus spp.', pow: 'Jelly wrestling', dep: 'Open ocean', c: 'var(--coral)', txt: 'Unfurls a huge cape and can wield stolen man-o’-war tentacles as weapons.', o: { body: '#d65b8a', cape: '#7a3cff', arms: 'reach' } }
+];
+const cards = $('#cards');
+cards.innerHTML = SPECIES.map((s, i) => `
+<article class="card" style="--c:${s.c};--tilt:${(i % 2 ? 1 : -1) * (0.6 + (i % 3) * .3)}deg">
+<div class="card-top"><span>Specimen ${String(i + 1).padStart(2, '0')}</span><span>Octopuses field sheet</span></div>
+<div class="card-img">${octoSVG({ ...s.o, seed: i * 11 + 2 })}</div>
+<h4>${s.n}</h4>
+<dl><dt>Species</dt><dd><i data-s>${s.sp}</i></dd><dt>Superpower</dt><dd class="tag" data-s>${s.pow}</dd><dt>Found</dt><dd data-s>${s.dep}</dd></dl>
+<p>${s.txt}</p>
+<div class="card-foot"><span>No. ${String(i + 1).padStart(2, '0')} / ${String(SPECIES.length).padStart(2, '0')}</span><i>${s.sp}</i></div>
+</article>`).join('');
+const cardEls = $$('.card');
+const cardSeen = new Set();
+(function donut() {
+const svg = $('#donut'), cx = 115, cy = 115, r = 82, C = 2 * Math.PI * r;
+const seg = [['var(--lime)', .64, 'Arms', '~2/3'], ['var(--coral)', .16, 'Central brain', ''], ['var(--sun)', .20, 'Optic lobes', '']];
+let acc = 0, html = `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#ffffff14" stroke-width="30"/>`;
+seg.forEach(([c, v], i) => {
+const len = C * v - 4;
+html += `<circle class="draw" cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${c}" stroke-width="30" style="--len:${C};stroke-dasharray:${len} ${C};stroke-dashoffset:${len};transition-delay:${i * .35}s" transform="rotate(${-90 + acc * 360} ${cx} ${cy})"/>`;
+acc += v;
+});
+html += `<text x="${cx}" y="${cy - 2}" text-anchor="middle" fill="#fff" font-size="40" font-weight="800" font-family="Inter Tight,sans-serif">2/3</text><text x="${cx}" y="${cy + 22}" text-anchor="middle" fill="#cdd8f0" font-size="12" font-family="Inter Tight,sans-serif">in the arms</text>`;
+const rows = [['Arms', '~64%', 'var(--lime)'], ['Optic lobes', '~20%', 'var(--sun)'], ['Central brain', '~16%', 'var(--coral)']];
+rows.forEach(([l, v, c], i) => { const y = 70 + i * 50; html += `<g transform="translate(250 ${y})"><rect width="10" height="10" rx="2" fill="${c}"/><text x="18" y="9" fill="#cdd8f0" font-size="12" font-family="Inter Tight,sans-serif">${l}</text><text x="18" y="32" fill="#fff" font-size="22" font-weight="800" font-family="Inter Tight,sans-serif">${v}</text></g>`; });
+svg.innerHTML = html;
+$$('.draw', svg).forEach(el => el.style.strokeDashoffset = el.style.strokeDasharray.split(' ')[0]);
+})();
+const chartObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { $$('#donut .draw').forEach(el => el.style.strokeDashoffset = 0); chartObs.disconnect(); } }), { threshold: .3 });
+chartObs.observe($('#chartCard'));
+const numObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { countTo(e.target, +e.target.dataset.to, 1600); numObs.unobserve(e.target); } }), { threshold: .5 });
+numObs.observe($('#bigNum'));
+const ROWS = [
+['Contortionists', 'no bones, no problem', 'With no skeleton, an octopus can squeeze through any gap bigger than its beak.', [100, 100, 40], 0],
+['Illusionists', 'masters of disguise', 'Skin packed with colour cells lets them vanish against coral, rock or sand in a blink.', [100, 100, 100], 2],
+['Jelly wrestlers', 'armed with stolen stingers', 'Some young blanket octopuses carry torn-off man-o’-war tentacles for defence.', [100, 70, 0], 4],
+['Cannibals', 'a tough dating scene', 'Octopuses will eat each other, sometimes in the middle of courtship.', [100, 30, 0], 6]
+];
+$('#rows').innerHTML = ROWS.map(([h, em, p, m, img], i) => `
+<div class="row">
+<h4>${h}<em>${em}</em></h4>
+<p>${p}</p>
+<div class="meter">${['Weird', 'Weirder', 'Weirdest'].map((l, k) => `<div class="m"><div><i style="--w:${m[k]}%;transition-delay:${k * .25}s"></i></div><label>${l}</label></div>`).join('')}</div>
+<div class="thumb" style="--tilt:${i % 2 ? -3 : 3}deg"><img src="${pageURL(PAGES[img], 400)}" alt="" loading="lazy"></div>
+</div>`).join('');
+const SPANS = [
+['Giant Pacific octopus', 'Enteroctopus dofleini', 6.0],
+['Seven-arm octopus', 'Haliphron atlanticus', 4.0],
+['Common octopus', 'Octopus vulgaris', 1.3],
+['Mimic octopus', 'Thaumoctopus mimicus', .6],
+['Blue-ringed octopus', 'Hapalochlaena spp.', .2]
+];
+$('#bars').insertAdjacentHTML('beforeend', SPANS.map(([n, s, v], i) => `
+<div class="bar-row${i ? '' : ' first'}" data-v="${v}"><div class="val">${v < 1 ? '~' : ''}${v.toFixed(1)} m</div>
+<div class="bar-wrap"><div class="bar"><i style="--w:${v / 6 * 100}%"></i></div><div class="bar-meta"><b>${n}</b><span>${s}</span></div></div></div>`).join(''));
+const barRows = $$('.bar-row');
+let spanShown = false;
+const q = $('#quote'); q.innerHTML = q.textContent.split(' ').map(w => `<span class="w">${w}</span>`).join(' ');
+const qWords = $$('.w', q);
+const LOGOS = [["Minds at Work", "https://static.wixstatic.com/media/256101_4dff72d626bf47c39d5720b12698b0f2~mv2.png/v1/fill/w_538,h_153,al_c,q_85/m.png"], ["Octopus Energy", "https://static.wixstatic.com/media/f931c5_65815c03310a42c5bacd9212fb798c2a~mv2.png/v1/fill/w_428,h_77,al_c,q_85/oe.png"], ["Mornington Peninsula Shire", "https://static.wixstatic.com/media/f931c5_894deaa155854d80a11d8283e07d98c6~mv2.png/v1/fill/w_203,h_142,al_c,q_85/mps.png"], ["TASRU", "https://static.wixstatic.com/media/256101_c27565adfb5642baa8b8d860513025e1~mv2.png/v1/fill/w_400,h_200,al_c,q_85/t.png"], ["Octonation", "https://static.wixstatic.com/media/256101_b84f42a4656249dea9f421794a89e3db~mv2.png/v1/crop/x_0,y_36,w_12157,h_3463/fill/w_336,h_96,al_c,q_85/o.png"]];
+const lg = LOGOS.map(([a, src]) => `<img src="${src}" alt="${a}" loading="lazy">`).join('');
+$('#logos').innerHTML = lg + lg;
+const dr = $('#drifters');
+const DRIFT = [[6, 10, 14, { body: '#3fb7e1', arms: 'reach' }], [74, 6, 12, { body: '#ef8fae', spots: 1 }], [40, 52, 16, { body: '#5dcbec', ears: 1, arms: 'tuck' }], [86, 60, 10, { body: '#f0b04a', arms: 'wave' }], [12, 70, 11, { body: '#b31e8d', arms: 'curl' }]];
+dr.innerHTML = DRIFT.map(([l, t, w, o], i) => `<div class="drifter" style="left:${l}%;top:${t}%;width:${w}vw;--d:${26 + i * 6}s;--dx:${(i % 2 ? -1 : 1) * 60}px;--dy:${-40 - i * 10}px">${octoSVG({ ...o, seed: i * 5 + 1 })}</div>`).join('');
+$$('#seg button').forEach(b => b.onclick = () => { $$('#seg button').forEach(x => x.classList.toggle('on', x === b)); });
+$('#copyBtn').onclick = async () => { try { await navigator.clipboard.writeText('sheree@shereemarris.com'); } catch (e) {} const b = $('#copyBtn'); b.textContent = 'Copied ✓'; setTimeout(() => b.textContent = 'Copy', 1800); };
+$('#form').onsubmit = e => { e.preventDefault(); const b = $('#sendBtn'); b.innerHTML = 'Sent, thank you <span class="arr">✓</span>'; b.style.background = '#fff'; e.target.reset(); setTimeout(() => { b.innerHTML = 'Send message <span class="arr">↘</span>'; b.style.background = ''; }, 3200); };
+const howPin = $('#howPin'), spPin = $('#species');
+const progOf = el => { const r = el.getBoundingClientRect(); return clamp(-r.top / (el.offsetHeight - innerHeight)); };
+function onScroll() {
+const hp = progOf(howPin);
+const si = Math.min(2, Math.floor(hp * 3));
+setStep(si);
+$$('#stepTabs button').forEach((b, k) => b.style.setProperty('--p', clamp(hp * 3 - k) * 100 + '%'));
+const hr = howPin.getBoundingClientRect();
+if (hr.bottom > 0 && hr.top < innerHeight) howSwarm.start(); else howSwarm.run = false;
+const sp = progOf(spPin);
+const lastC = cardEls[cardEls.length - 1];
+const maxX = Math.max(0, lastC.offsetLeft + lastC.offsetWidth + parseFloat(getComputedStyle(cards).paddingLeft) - innerWidth);
+cards.style.transform = `translate3d(${-sp * maxX}px,0,0)`;
+$('#speciesBar').style.width = sp * 100 + '%';
+cardEls.forEach((c, i) => { const r = c.getBoundingClientRect(); if (!cardSeen.has(i) && r.left < innerWidth * .95 && r.top < innerHeight) { cardSeen.add(i); $$('[data-s]', c).forEach((d, k) => { const txt = d.textContent; d.textContent = ''; setTimeout(() => { d.textContent = txt.replace(/./g, ' '); scramble(d, txt, 650); }, k * 120); }); } });
+barRows.forEach(r => { const b = r.getBoundingClientRect(); if (b.top < innerHeight * .8) r.classList.add('on'); });
+if (!spanShown && barRows[0].classList.contains('on')) { spanShown = true; countTo($('#spanNum'), 6, 1500, ' m', 1); }
+const qr = q.getBoundingClientRect();
+const qp = clamp((innerHeight * .85 - qr.top) / (qr.height + innerHeight * .35));
+const lit = Math.floor(qp * qWords.length);
+qWords.forEach((w, i) => w.classList.toggle('on', i < lit));
+}
+addEventListener('scroll', onScroll, { passive: true });
+addEventListener('resize', () => { onScroll(); });
+const plates = $$('[data-plate]');
+function platesScroll() {
+plates.forEach(pl => {
+const r = pl.getBoundingClientRect(), vh = innerHeight;
+if (r.bottom < -50 || r.top > vh + 50) return;
+const enter = clamp((vh - r.top) / vh);            // 0 → 1 as it slides in
+const pass = clamp(-r.top / (r.height - vh || 1));  // 0 → 1 while pinned area scrolls
+const m = pl.querySelector('.plate-media');
+m.style.setProperty('--ci', (1 - easeOut(enter)) * 8 + '%');
+m.style.setProperty('--cr', (1 - enter) * 22 + 'px');
+m.style.setProperty('--sc', (1.25 - easeOut(enter) * .25 + pass * .06).toFixed(4));
+m.style.setProperty('--ty', (pass * -4) + '%');
+pl.style.setProperty('--to', enter > .6 ? 1 : 0);
+if (enter > .55 && !pl._in) { pl._in = 1; $$('.line', pl).forEach(l => l.classList.add('in')); }
+});
+}
+addEventListener('scroll', platesScroll, { passive: true }); addEventListener('resize', platesScroll);
+const photoObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); photoObs.unobserve(e.target); } }), { threshold: .25 });
+$$('.reveal-photo').forEach(f => photoObs.observe(f));
+const lb = $('#lightbox');
+$$('.duo figure, .plate-media').forEach(el => el.addEventListener('click', () => { const img = el.querySelector('img'); lb.querySelector('img').src = img.src; lb.querySelector('span').textContent = img.alt; lb.classList.add('on'); }));
+lb.onclick = () => lb.classList.remove('on');
+addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); });
+observeAll(); onScroll(); platesScroll();
+const seen = (() => { try { return sessionStorage.getItem('octo-intro'); } catch (e) { return null; } })();
+if (seen || reduce) { intro.classList.add('gone'); document.body.classList.remove('locked'); introDone = true; $('.hero').classList.add('in'); $$('.hero .line,.hero .fade').forEach(el => el.classList.add('in')); }
+else { try { sessionStorage.setItem('octo-intro', '1'); } catch (e) {} playIntro(); }
+})();
+</script>
+</body>
+</html>
